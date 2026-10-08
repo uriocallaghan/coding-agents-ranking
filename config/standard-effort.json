@@ -1,0 +1,15 @@
+{
+  "$comment": "Which variant counts as a model's 'standard effort': the level its provider ships by default in the API / first-party coding agent. For each model family the first effort in `prefer` that exists in the data wins; otherwise `fallback` order is used. `overrides` pins a specific family (key = lowercase alphanumeric tokens joined by '-', e.g. 'claude-opus-5'). Edit freely; the next data refresh applies it.",
+  "fallback": ["default", "high", "medium", "max", "xhigh", "low", "minimal", "none"],
+  "rules": [
+    { "vendor": "Anthropic", "prefer": ["high", "default", "xhigh", "max", "medium"] },
+    { "vendor": "OpenAI", "prefer": ["medium", "default", "high"] },
+    { "vendor": "Google", "prefer": ["high", "default", "medium"] },
+    { "vendor": "SpaceXAI", "prefer": ["high", "default", "medium"] },
+    { "vendor": "xAI", "prefer": ["high", "default", "medium"] },
+    { "vendor": "Meta", "prefer": ["high", "default", "xhigh", "medium"] },
+    { "vendor": "Alibaba", "prefer": ["default", "high", "max", "medium"] },
+    { "vendor": "DeepSeek", "prefer": ["high", "default", "max"] }
+  ],
+  "overrides": {}
+}

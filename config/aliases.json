@@ -1,0 +1,6 @@
+{
+  "$comment": "Manual Arena → Artificial Analysis matches, for names the automatic matcher can't pair. Key: Arena model name exactly as shown. Value: { family: AA family display name, effort?: none|minimal|low|medium|default|high|xhigh|max }.",
+  "aliases": {},
+  "$comment_maxIsModelName": "Lowercase name prefixes where a trailing 'max' is part of the model name, not an effort level (e.g. 'qwen3.8-max').",
+  "maxIsModelName": ["qwen"]
+}

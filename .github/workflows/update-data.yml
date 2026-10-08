@@ -1,0 +1,47 @@
+name: Update data
+
+on:
+  schedule:
+    # Every 6 hours. Each run uses ~4 Artificial Analysis requests (200 models/page);
+    # the free tier allows 25 a day.
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['config/**', 'scripts/**', 'src/lib/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Fetch and merge sources
+        run: npm run fetch
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+      - name: Commit changed data
+        run: |
+          git add public/data data
+          if git diff --cached --quiet; then
+            echo "No data changes."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
