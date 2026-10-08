@@ -14,13 +14,15 @@ By default every model is compared at its **standard effort**: the reasoning lev
 `.github/workflows/update-data.yml` runs every 6 hours (and on demand):
 
 1. `npm run fetch` pulls both sources, matches models across them, picks the standard effort per model and writes `public/data/ranking.json`.
-2. If the data changed, the bot commits it to `main`, and Netlify rebuilds the site.
+2. If the data changed, the bot commits it to the branch it ran on (the default branch for scheduled runs), and Netlify rebuilds the site.
 
 If a source fails, the last good copy in `data/sources/` is used and the site shows a "stale" notice. A compact daily history is kept in `data/history/`.
 
 ### Setup
 
-Add a repository secret **`AA_API_KEY`** (create one at artificialanalysis.ai → API key management). Without it, the fetcher falls back to a public daily mirror of the same free endpoint.
+1. Add a repository secret **`AA_API_KEY`** (create one at artificialanalysis.ai → API key management). Without it, the fetcher falls back to a public daily mirror of the same free endpoint.
+2. In Netlify, link the `ranking-uriocallaghan` project to this repository (production branch = the repo's default branch) and add the custom domain `ranking.uriocallaghan.com`.
+3. Optional: create a Netlify build hook and save its URL as the secret **`NETLIFY_BUILD_HOOK`**. The workflow calls it after each data commit, which avoids "pending approval" builds for bot commits on private repos.
 
 ## Configuration
 

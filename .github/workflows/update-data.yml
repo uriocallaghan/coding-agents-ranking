@@ -7,7 +7,6 @@ on:
     - cron: '17 */6 * * *'
   workflow_dispatch:
   push:
-    branches: [main]
     paths: ['config/**', 'scripts/**', 'src/lib/**']
 
 permissions:
@@ -21,6 +20,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      NETLIFY_BUILD_HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -45,3 +46,10 @@ jobs:
               commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+        id: commit
+      # Optional: a Netlify build hook makes the rebuild independent of
+      # Netlify's commit-author checks on private repos.
+      - name: Trigger Netlify build
+        if: steps.commit.outputs.changed == 'true' && env.NETLIFY_BUILD_HOOK != ''
+        run: curl -fsS -X POST -d '{}' "$NETLIFY_BUILD_HOOK"
