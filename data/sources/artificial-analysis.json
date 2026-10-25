@@ -11,8 +11,8 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.6,
       "priceOutput": 1.8,
-      "speed": 65.63,
-      "ttfa": 3.37
+      "speed": 67.19,
+      "ttfa": 3.39
     },
     {
       "slug": "gemini-3-5-flash",
@@ -25,8 +25,8 @@
       "intelligenceIndex": 32.6,
       "priceInput": 1.5,
       "priceOutput": 9,
-      "speed": 215.83,
-      "ttfa": 14.18
+      "speed": 203.34,
+      "ttfa": 14
     },
     {
       "slug": "mimo-v2-5-pro",
@@ -39,8 +39,8 @@
       "intelligenceIndex": 26,
       "priceInput": 0.4125,
       "priceOutput": 1.02,
-      "speed": 51.85,
-      "ttfa": 39.72
+      "speed": 51.71,
+      "ttfa": 39.97
     },
     {
       "slug": "jt-35b-flash",
@@ -67,8 +67,8 @@
       "intelligenceIndex": 34.2,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 101.42,
-      "ttfa": 1.41
+      "speed": 104.57,
+      "ttfa": 1.4
     },
     {
       "slug": "mercury-2",
@@ -81,8 +81,8 @@
       "intelligenceIndex": 10.8,
       "priceInput": 0.25,
       "priceOutput": 0.75,
-      "speed": 442.63,
-      "ttfa": 7.34
+      "speed": 454.84,
+      "ttfa": 5.55
     },
     {
       "slug": "qwen3-5-omni-plus",
@@ -95,8 +95,8 @@
       "intelligenceIndex": 20.4,
       "priceInput": 0.4,
       "priceOutput": 4.8,
-      "speed": 114.39,
-      "ttfa": 1.99
+      "speed": 119.69,
+      "ttfa": 2.04
     },
     {
       "slug": "nova-2-0-omni-reasoning-medium",
@@ -123,8 +123,8 @@
       "intelligenceIndex": 28.5,
       "priceInput": 1.75,
       "priceOutput": 14,
-      "speed": 82.25,
-      "ttfa": 145.11
+      "speed": 86.65,
+      "ttfa": 142.21
     },
     {
       "slug": "qwen3-5-122b-a10b-non-reasoning",
@@ -137,8 +137,8 @@
       "intelligenceIndex": 17.7,
       "priceInput": 0.4,
       "priceOutput": 3.2,
-      "speed": 141.48,
-      "ttfa": 2.24
+      "speed": 143.56,
+      "ttfa": 2.29
     },
     {
       "slug": "gemma-4-12b-non-reasoning",
@@ -151,8 +151,8 @@
       "intelligenceIndex": 9.4,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 123.53,
-      "ttfa": 2.22
+      "speed": 117.58,
+      "ttfa": 2.27
     },
     {
       "slug": "gemini-3-5-flash-minimal",
@@ -221,8 +221,8 @@
       "intelligenceIndex": 40.8,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 103.95,
-      "ttfa": 1.39
+      "speed": 106.14,
+      "ttfa": 1.26
     },
     {
       "slug": "qwen2-5-coder-32b-instruct",
@@ -291,8 +291,8 @@
       "intelligenceIndex": 23.7,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 127.04,
-      "ttfa": 8.06
+      "speed": 126.74,
+      "ttfa": 8.99
     },
     {
       "slug": "muse-spark-1-2",
@@ -305,8 +305,8 @@
       "intelligenceIndex": 39.6,
       "priceInput": 1.25,
       "priceOutput": 4.25,
-      "speed": 287.58,
-      "ttfa": 18.61
+      "speed": 270.63,
+      "ttfa": 20.18
     },
     {
       "slug": "gpt-5-6-luna-low",
@@ -319,8 +319,8 @@
       "intelligenceIndex": 21,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 121.2,
-      "ttfa": 1.53
+      "speed": 117.12,
+      "ttfa": 1.44
     },
     {
       "slug": "claude-fable-5-1-low",
@@ -333,8 +333,8 @@
       "intelligenceIndex": 46.8,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 58.53,
-      "ttfa": 1.82
+      "speed": 57.41,
+      "ttfa": 1.63
     },
     {
       "slug": "mistral-medium-3-1",
@@ -361,8 +361,8 @@
       "intelligenceIndex": 7.1,
       "priceInput": 0.05,
       "priceOutput": 0.4,
-      "speed": 127.54,
-      "ttfa": 0.89
+      "speed": 144.66,
+      "ttfa": 0.94
     },
     {
       "slug": "gemini-2-5-pro-05-06",
@@ -390,7 +390,7 @@
       "priceInput": 1.1,
       "priceOutput": 4.4,
       "speed": 224.98,
-      "ttfa": 16.23
+      "ttfa": 15.45
     },
     {
       "slug": "o1-preview",
@@ -445,7 +445,7 @@
       "intelligenceIndex": 33.5,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 80.94,
+      "speed": 80.39,
       "ttfa": 1.83
     },
     {
@@ -459,8 +459,8 @@
       "intelligenceIndex": 51,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 51.34,
-      "ttfa": 76.57
+      "speed": 52.49,
+      "ttfa": 86.71
     },
     {
       "slug": "qwen3-coder-480b-a35b-instruct",
@@ -473,8 +473,8 @@
       "intelligenceIndex": 11.9,
       "priceInput": 0.375,
       "priceOutput": 1.4,
-      "speed": 83.18,
-      "ttfa": 1.13
+      "speed": 84.74,
+      "ttfa": 1.1
     },
     {
       "slug": "gemini-3-5-flash-lite",
@@ -487,8 +487,8 @@
       "intelligenceIndex": 22.2,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 430.16,
-      "ttfa": 6.94
+      "speed": 413.76,
+      "ttfa": 7.48
     },
     {
       "slug": "step-5",
@@ -501,7 +501,7 @@
       "intelligenceIndex": 43.7,
       "priceInput": 1,
       "priceOutput": 2.7,
-      "speed": 228.93,
+      "speed": 228.73,
       "ttfa": 9.9
     },
     {
@@ -571,8 +571,8 @@
       "intelligenceIndex": 6,
       "priceInput": 0.25,
       "priceOutput": 0.97,
-      "speed": 96.31,
-      "ttfa": 1.78
+      "speed": 96.51,
+      "ttfa": 1.82
     },
     {
       "slug": "grok-build-0-1-06-16",
@@ -585,8 +585,8 @@
       "intelligenceIndex": 27.2,
       "priceInput": 1,
       "priceOutput": 2,
-      "speed": 63.93,
-      "ttfa": 32.77
+      "speed": 65.02,
+      "ttfa": 32.08
     },
     {
       "slug": "granite-4-2-3b",
@@ -599,8 +599,8 @@
       "intelligenceIndex": 9.1,
       "priceInput": 0.03,
       "priceOutput": 0.12,
-      "speed": 93.18,
-      "ttfa": 22.23
+      "speed": 51.35,
+      "ttfa": 39.68
     },
     {
       "slug": "nova-2-0-pro-reasoning-medium",
@@ -613,8 +613,8 @@
       "intelligenceIndex": 14.2,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 124.88,
-      "ttfa": 27.89
+      "speed": 126.63,
+      "ttfa": 27.55
     },
     {
       "slug": "inkling",
@@ -628,7 +628,7 @@
       "priceInput": 1,
       "priceOutput": 4.05,
       "speed": 195.49,
-      "ttfa": 11.99
+      "ttfa": 12.02
     },
     {
       "slug": "kimi-k2-6",
@@ -641,8 +641,8 @@
       "intelligenceIndex": 27,
       "priceInput": 0.95,
       "priceOutput": 4,
-      "speed": 64.26,
-      "ttfa": 72.05
+      "speed": 91.46,
+      "ttfa": 51.44
     },
     {
       "slug": "deepseek-r1-0120",
@@ -655,8 +655,8 @@
       "intelligenceIndex": 11.4,
       "priceInput": 2,
       "priceOutput": 4,
-      "speed": 146.01,
-      "ttfa": 17.18
+      "speed": 149.11,
+      "ttfa": 16.8
     },
     {
       "slug": "deepseek-r1-distill-llama-8b",
@@ -697,8 +697,8 @@
       "intelligenceIndex": 18.4,
       "priceInput": 0.6,
       "priceOutput": 3.6,
-      "speed": 58.34,
-      "ttfa": 56.72
+      "speed": 58.91,
+      "ttfa": 56.23
     },
     {
       "slug": "lfm2-1-2b",
@@ -725,8 +725,8 @@
       "intelligenceIndex": 23.6,
       "priceInput": 0.95,
       "priceOutput": 4,
-      "speed": 62.13,
-      "ttfa": 2.69
+      "speed": 87.99,
+      "ttfa": 2.62
     },
     {
       "slug": "magistral-small",
@@ -753,8 +753,8 @@
       "intelligenceIndex": 12.7,
       "priceInput": 0.16,
       "priceOutput": 0.65,
-      "speed": 72.98,
-      "ttfa": 28.08
+      "speed": 49.27,
+      "ttfa": 41.36
     },
     {
       "slug": "k2-horizon-7b",
@@ -781,8 +781,8 @@
       "intelligenceIndex": 37.9,
       "priceInput": 0.14,
       "priceOutput": 0.28,
-      "speed": 56.94,
-      "ttfa": 39.24
+      "speed": 55.76,
+      "ttfa": 40.29
     },
     {
       "slug": "lfm-40b",
@@ -809,8 +809,8 @@
       "intelligenceIndex": 22.8,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 63.27,
-      "ttfa": 33.3
+      "speed": 60.24,
+      "ttfa": 34.8
     },
     {
       "slug": "mistral-small-4-non-reasoning",
@@ -823,8 +823,8 @@
       "intelligenceIndex": 9,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 171.33,
-      "ttfa": 0.93
+      "speed": 173.29,
+      "ttfa": 0.92
     },
     {
       "slug": "claude-opus-5-xhigh",
@@ -866,7 +866,7 @@
       "priceInput": 2,
       "priceOutput": 10,
       "speed": 66.32,
-      "ttfa": 1
+      "ttfa": 0.81
     },
     {
       "slug": "mimo-v2-0206",
@@ -935,8 +935,8 @@
       "intelligenceIndex": 10,
       "priceInput": 0.07,
       "priceOutput": 0.3,
-      "speed": 174.29,
-      "ttfa": 12.35
+      "speed": 182.73,
+      "ttfa": 11.86
     },
     {
       "slug": "qwen3-5-27b",
@@ -949,8 +949,8 @@
       "intelligenceIndex": 22.9,
       "priceInput": 0.3,
       "priceOutput": 2.4,
-      "speed": 77.38,
-      "ttfa": 31.39
+      "speed": 77.25,
+      "ttfa": 31.52
     },
     {
       "slug": "o3",
@@ -963,8 +963,8 @@
       "intelligenceIndex": 20.2,
       "priceInput": 2,
       "priceOutput": 8,
-      "speed": 138.32,
-      "ttfa": 7.39
+      "speed": 152.22,
+      "ttfa": 7.15
     },
     {
       "slug": "gemini-1-5-pro-may-2024",
@@ -1019,8 +1019,8 @@
       "intelligenceIndex": 41.8,
       "priceInput": 0.15,
       "priceOutput": 0.5,
-      "speed": 68.86,
-      "ttfa": 32.27
+      "speed": 69.56,
+      "ttfa": 31.71
     },
     {
       "slug": "gpt-6-luna-xhigh",
@@ -1033,8 +1033,8 @@
       "intelligenceIndex": 34.6,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 127.75,
-      "ttfa": 18.19
+      "speed": 127.09,
+      "ttfa": 17.99
     },
     {
       "slug": "deepseek-v3-1-reasoning",
@@ -1047,8 +1047,8 @@
       "intelligenceIndex": 13.5,
       "priceInput": 0.58,
       "priceOutput": 1.68,
-      "speed": 119.13,
-      "ttfa": 19.51
+      "speed": 119.53,
+      "ttfa": 19.45
     },
     {
       "slug": "llama-3-3-nemotron-super-49b-reasoning",
@@ -1075,8 +1075,8 @@
       "intelligenceIndex": 17,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 139.07,
-      "ttfa": 17.62
+      "speed": 147.85,
+      "ttfa": 16.87
     },
     {
       "slug": "mistral-large-2407",
@@ -1145,7 +1145,7 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.1,
       "priceOutput": 0.4,
-      "speed": 289.69,
+      "speed": 285.33,
       "ttfa": 0.32
     },
     {
@@ -1159,8 +1159,8 @@
       "intelligenceIndex": 6,
       "priceInput": 0.7,
       "priceOutput": 0.7,
-      "speed": 31.07,
-      "ttfa": 2.12
+      "speed": 31.77,
+      "ttfa": 2.08
     },
     {
       "slug": "north-mini-code",
@@ -1173,8 +1173,8 @@
       "intelligenceIndex": 9.9,
       "priceInput": 0,
       "priceOutput": 0,
-      "speed": 59.83,
-      "ttfa": 33.88
+      "speed": 64.89,
+      "ttfa": 31.27
     },
     {
       "slug": "sonar-reasoning-pro",
@@ -1201,8 +1201,8 @@
       "intelligenceIndex": 38.4,
       "priceInput": 5,
       "priceOutput": 30,
-      "speed": 85.97,
-      "ttfa": 39.15
+      "speed": 89.17,
+      "ttfa": 34.44
     },
     {
       "slug": "mistral-medium",
@@ -1229,8 +1229,8 @@
       "intelligenceIndex": 52.4,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 54.81,
-      "ttfa": 154.14
+      "speed": 61.49,
+      "ttfa": 133.2
     },
     {
       "slug": "nova-2-0-omni",
@@ -1285,8 +1285,8 @@
       "intelligenceIndex": 37.8,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 187.17,
-      "ttfa": 21.71
+      "speed": 180.52,
+      "ttfa": 22.9
     },
     {
       "slug": "grok-4-7-low",
@@ -1299,8 +1299,8 @@
       "intelligenceIndex": 42.2,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 77.27,
-      "ttfa": 4.77
+      "speed": 77.97,
+      "ttfa": 7.23
     },
     {
       "slug": "claude-opus-5-low",
@@ -1313,8 +1313,8 @@
       "intelligenceIndex": 39.4,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 52.71,
-      "ttfa": 2.69
+      "speed": 53.28,
+      "ttfa": 2.05
     },
     {
       "slug": "qwen3-5-9b-non-reasoning",
@@ -1327,8 +1327,8 @@
       "intelligenceIndex": 13.3,
       "priceInput": 0.17,
       "priceOutput": 0.25,
-      "speed": 78.95,
-      "ttfa": 0.8
+      "speed": 79.77,
+      "ttfa": 0.89
     },
     {
       "slug": "mistral-7b-instruct",
@@ -1355,8 +1355,8 @@
       "intelligenceIndex": 13.1,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 223.51,
-      "ttfa": 17.78
+      "speed": 210.08,
+      "ttfa": 15.37
     },
     {
       "slug": "gemma-3-4b",
@@ -1383,8 +1383,8 @@
       "intelligenceIndex": 15.6,
       "priceInput": 0.4,
       "priceOutput": 3.2,
-      "speed": 128.93,
-      "ttfa": 17.76
+      "speed": 128.43,
+      "ttfa": 17.85
     },
     {
       "slug": "mimo-v2-5-0424",
@@ -1397,8 +1397,8 @@
       "intelligenceIndex": 21.8,
       "priceInput": 0.133,
       "priceOutput": 0.266,
-      "speed": 74.56,
-      "ttfa": 27.95
+      "speed": 55.16,
+      "ttfa": 37.55
     },
     {
       "slug": "grok-4-1-fast-reasoning",
@@ -1439,8 +1439,8 @@
       "intelligenceIndex": 6.8,
       "priceInput": 0.05,
       "priceOutput": 0.2,
-      "speed": 270.81,
-      "ttfa": 0.77
+      "speed": 275.25,
+      "ttfa": 0.7
     },
     {
       "slug": "claude-sonnet-5",
@@ -1453,8 +1453,8 @@
       "intelligenceIndex": 38.2,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 83.5,
-      "ttfa": 173.83
+      "speed": 83.21,
+      "ttfa": 178.21
     },
     {
       "slug": "grok-3",
@@ -1467,8 +1467,8 @@
       "intelligenceIndex": 12.1,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 88.38,
-      "ttfa": 1.61
+      "speed": 78.5,
+      "ttfa": 1.65
     },
     {
       "slug": "glm-5v-turbo",
@@ -1495,8 +1495,8 @@
       "intelligenceIndex": 7.1,
       "priceInput": 0.08,
       "priceOutput": 0.135,
-      "speed": 42.67,
-      "ttfa": 0.89
+      "speed": 46.44,
+      "ttfa": 1.01
     },
     {
       "slug": "mimo-v2-6-pro",
@@ -1509,8 +1509,8 @@
       "intelligenceIndex": 46.3,
       "priceInput": 0.435,
       "priceOutput": 0.87,
-      "speed": 54.75,
-      "ttfa": 39.2
+      "speed": 56.81,
+      "ttfa": 38.03
     },
     {
       "slug": "claude-opus-4-5-thinking",
@@ -1523,8 +1523,8 @@
       "intelligenceIndex": 29.1,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 57.12,
-      "ttfa": 17.81
+      "speed": 53.66,
+      "ttfa": 14.86
     },
     {
       "slug": "grok-4-6-medium",
@@ -1537,8 +1537,8 @@
       "intelligenceIndex": 42.8,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 77.67,
-      "ttfa": 27.03
+      "speed": 70.69,
+      "ttfa": 25.94
     },
     {
       "slug": "claude-sonnet-5-5-high",
@@ -1552,7 +1552,7 @@
       "priceInput": 2,
       "priceOutput": 10,
       "speed": 105.97,
-      "ttfa": 10.56
+      "ttfa": 10.1
     },
     {
       "slug": "qwen3-next-80b-a3b-instruct",
@@ -1565,8 +1565,8 @@
       "intelligenceIndex": 9.6,
       "priceInput": 0.1,
       "priceOutput": 1.1,
-      "speed": 98.9,
-      "ttfa": 0.79
+      "speed": 134.06,
+      "ttfa": 0.76
     },
     {
       "slug": "llama-nemotron-super-49b-v1-5",
@@ -1593,8 +1593,8 @@
       "intelligenceIndex": 30.1,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 109.13,
-      "ttfa": 1.6
+      "speed": 114.44,
+      "ttfa": 1.49
     },
     {
       "slug": "gemini-2-5-pro",
@@ -1607,8 +1607,8 @@
       "intelligenceIndex": 16.1,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 118.99,
-      "ttfa": 22.4
+      "speed": 109.84,
+      "ttfa": 22.64
     },
     {
       "slug": "grok-4-7-high",
@@ -1621,8 +1621,8 @@
       "intelligenceIndex": 46.3,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 87.68,
-      "ttfa": 18.67
+      "speed": 85.52,
+      "ttfa": 19.49
     },
     {
       "slug": "minimax-m2-1",
@@ -1635,8 +1635,8 @@
       "intelligenceIndex": 20.9,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 67.62,
-      "ttfa": 31.19
+      "speed": 58.47,
+      "ttfa": 35.85
     },
     {
       "slug": "minimax-m3",
@@ -1649,8 +1649,8 @@
       "intelligenceIndex": 29.2,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 97.01,
-      "ttfa": 21.92
+      "speed": 103.46,
+      "ttfa": 20.64
     },
     {
       "slug": "grok-2-1212",
@@ -1691,8 +1691,8 @@
       "intelligenceIndex": 16.8,
       "priceInput": 0.25,
       "priceOutput": 2,
-      "speed": 118.18,
-      "ttfa": 54.16
+      "speed": 117.15,
+      "ttfa": 54.47
     },
     {
       "slug": "nemotron-3-5-lightning",
@@ -1705,8 +1705,8 @@
       "intelligenceIndex": 12.9,
       "priceInput": 0.06,
       "priceOutput": 0.2,
-      "speed": 288.9,
-      "ttfa": 7.55
+      "speed": 293.3,
+      "ttfa": 7.42
     },
     {
       "slug": "qwen3-4b-2507-instruct-reasoning",
@@ -1789,8 +1789,8 @@
       "intelligenceIndex": 14.9,
       "priceInput": 0.07,
       "priceOutput": 0.4,
-      "speed": 85.09,
-      "ttfa": 24.72
+      "speed": 83.73,
+      "ttfa": 24.97
     },
     {
       "slug": "phi-4-multimodal",
@@ -1817,8 +1817,8 @@
       "intelligenceIndex": 4.9,
       "priceInput": 0.03,
       "priceOutput": 0.25,
-      "speed": 38.48,
-      "ttfa": 12.44
+      "speed": 26.65,
+      "ttfa": 15.84
     },
     {
       "slug": "deepseek-v2",
@@ -1845,8 +1845,8 @@
       "intelligenceIndex": 11.2,
       "priceInput": 0.135,
       "priceOutput": 0.2,
-      "speed": 58.83,
-      "ttfa": 35.93
+      "speed": 60.57,
+      "ttfa": 34.95
     },
     {
       "slug": "o3-mini",
@@ -1887,8 +1887,8 @@
       "intelligenceIndex": 24.7,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 47.11,
-      "ttfa": 1.02
+      "speed": 45.68,
+      "ttfa": 1
     },
     {
       "slug": "ling-2-6-1t",
@@ -1929,8 +1929,8 @@
       "intelligenceIndex": 6.8,
       "priceInput": 0.05,
       "priceOutput": 0.195,
-      "speed": 165.34,
-      "ttfa": 1.04
+      "speed": 168.02,
+      "ttfa": 1.03
     },
     {
       "slug": "command-a-plus",
@@ -1943,8 +1943,8 @@
       "intelligenceIndex": 13.1,
       "priceInput": 0,
       "priceOutput": 0,
-      "speed": 148.84,
-      "ttfa": 13.97
+      "speed": 161.87,
+      "ttfa": 12.87
     },
     {
       "slug": "gpt-6-astra",
@@ -1957,8 +1957,8 @@
       "intelligenceIndex": 52.7,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 58.12,
-      "ttfa": 261.4
+      "speed": 67.78,
+      "ttfa": 272.88
     },
     {
       "slug": "claude-opus-5-5",
@@ -1971,8 +1971,8 @@
       "intelligenceIndex": 57.6,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 96.14,
-      "ttfa": 588.68
+      "speed": 96.15,
+      "ttfa": 638.47
     },
     {
       "slug": "exaone-4-0-32b",
@@ -1999,8 +1999,8 @@
       "intelligenceIndex": 30.9,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 49.05,
-      "ttfa": 1.28
+      "speed": 46.99,
+      "ttfa": 1.19
     },
     {
       "slug": "g9v3-3b",
@@ -2027,8 +2027,8 @@
       "intelligenceIndex": 7.6,
       "priceInput": 0.6,
       "priceOutput": 1.8,
-      "speed": 60.77,
-      "ttfa": 36.23
+      "speed": 63.47,
+      "ttfa": 34.83
     },
     {
       "slug": "qwen3-5-4b-non-reasoning",
@@ -2041,8 +2041,8 @@
       "intelligenceIndex": 10.8,
       "priceInput": 0.03,
       "priceOutput": 0.15,
-      "speed": 10.95,
-      "ttfa": 0.97
+      "speed": 13.7,
+      "ttfa": 0.93
     },
     {
       "slug": "qwen3-5-397b-a17b-non-reasoning",
@@ -2055,8 +2055,8 @@
       "intelligenceIndex": 21.4,
       "priceInput": 0.6,
       "priceOutput": 3.6,
-      "speed": 59.19,
-      "ttfa": 2.09
+      "speed": 59.58,
+      "ttfa": 2.14
     },
     {
       "slug": "k2-horizon-3-7b",
@@ -2083,8 +2083,8 @@
       "intelligenceIndex": 12,
       "priceInput": 0.21,
       "priceOutput": 0.84,
-      "speed": 37.46,
-      "ttfa": 1.33
+      "speed": 44.25,
+      "ttfa": 1.26
     },
     {
       "slug": "olmo-3-7b-think",
@@ -2153,8 +2153,8 @@
       "intelligenceIndex": 5.9,
       "priceInput": 0.035,
       "priceOutput": 0.14,
-      "speed": 279.74,
-      "ttfa": 0.85
+      "speed": 289.62,
+      "ttfa": 0.8
     },
     {
       "slug": "sarvam-m-reasoning",
@@ -2181,8 +2181,8 @@
       "intelligenceIndex": 38.4,
       "priceInput": 1.36,
       "priceOutput": 4.18,
-      "speed": 96.69,
-      "ttfa": 23.82
+      "speed": 106.24,
+      "ttfa": 20.74
     },
     {
       "slug": "qwen-turbo",
@@ -2223,8 +2223,8 @@
       "intelligenceIndex": 20.2,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 49.11,
-      "ttfa": 3.81
+      "speed": 48.47,
+      "ttfa": 3.94
     },
     {
       "slug": "mistral-small-2402",
@@ -2252,7 +2252,7 @@
       "priceInput": 1.25,
       "priceOutput": 4.25,
       "speed": 150.85,
-      "ttfa": 14.04
+      "ttfa": 14.03
     },
     {
       "slug": "gpt-6-luna-medium",
@@ -2293,8 +2293,8 @@
       "intelligenceIndex": 9,
       "priceInput": 0.05,
       "priceOutput": 0.22,
-      "speed": 154.42,
-      "ttfa": 13.77
+      "speed": 159.12,
+      "ttfa": 13.34
     },
     {
       "slug": "minimax-m1-40k",
@@ -2322,7 +2322,7 @@
       "priceInput": 0.75,
       "priceOutput": 4.5,
       "speed": 207.65,
-      "ttfa": 3.94
+      "ttfa": 4.19
     },
     {
       "slug": "olmo-3-1-32b-think",
@@ -2349,8 +2349,8 @@
       "intelligenceIndex": 19.8,
       "priceInput": 0.6,
       "priceOutput": 3.6,
-      "speed": 57.82,
-      "ttfa": 3.59
+      "speed": 57.5,
+      "ttfa": 3.56
     },
     {
       "slug": "nex-n2-pro",
@@ -2377,8 +2377,8 @@
       "intelligenceIndex": 12.7,
       "priceInput": 2,
       "priceOutput": 8,
-      "speed": 160.81,
-      "ttfa": 0.89
+      "speed": 181.98,
+      "ttfa": 0.86
     },
     {
       "slug": "claude-fable-5-1-medium",
@@ -2391,8 +2391,8 @@
       "intelligenceIndex": 48.9,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 55.56,
-      "ttfa": 4.09
+      "speed": 54.77,
+      "ttfa": 4.31
     },
     {
       "slug": "gpt-6-1-sol-high",
@@ -2405,8 +2405,8 @@
       "intelligenceIndex": 50.2,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 50.74,
-      "ttfa": 32.41
+      "speed": 52.3,
+      "ttfa": 35.27
     },
     {
       "slug": "command-a",
@@ -2419,8 +2419,8 @@
       "intelligenceIndex": 7,
       "priceInput": 2.5,
       "priceOutput": 10,
-      "speed": 45.65,
-      "ttfa": 1.72
+      "speed": 34.32,
+      "ttfa": 1.81
     },
     {
       "slug": "lfm2-5-vl-1-6b",
@@ -2503,8 +2503,8 @@
       "intelligenceIndex": 7.6,
       "priceInput": 0.135,
       "priceOutput": 0.55,
-      "speed": 132.48,
-      "ttfa": 15.67
+      "speed": 162.35,
+      "ttfa": 12.9
     },
     {
       "slug": "claude-fable-5-1",
@@ -2517,8 +2517,8 @@
       "intelligenceIndex": 53.4,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 68.4,
-      "ttfa": 164.48
+      "speed": 69.63,
+      "ttfa": 166.61
     },
     {
       "slug": "mixtral-8x7b-instruct",
@@ -2531,8 +2531,8 @@
       "intelligenceIndex": 5.1,
       "priceInput": 0.45,
       "priceOutput": 0.7,
-      "speed": 25.11,
-      "ttfa": 1.1
+      "speed": 25.38,
+      "ttfa": 1.06
     },
     {
       "slug": "molmo2-8b",
@@ -2559,8 +2559,8 @@
       "intelligenceIndex": 11.3,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 183.13,
-      "ttfa": 11.82
+      "speed": 179.19,
+      "ttfa": 11.98
     },
     {
       "slug": "qwen3-5-0-8b-non-reasoning",
@@ -2587,8 +2587,8 @@
       "intelligenceIndex": 27.9,
       "priceInput": 1,
       "priceOutput": 3.2,
-      "speed": 68.35,
-      "ttfa": 47.27
+      "speed": 69,
+      "ttfa": 46.71
     },
     {
       "slug": "claude-opus-4-5",
@@ -2601,8 +2601,8 @@
       "intelligenceIndex": 23.7,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 48,
-      "ttfa": 1.09
+      "speed": 48.15,
+      "ttfa": 1.02
     },
     {
       "slug": "claude-haiku-5-5-xhigh",
@@ -2615,8 +2615,8 @@
       "intelligenceIndex": 41.2,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 190.2,
-      "ttfa": 55.53
+      "speed": 186.13,
+      "ttfa": 57.11
     },
     {
       "slug": "qwen-chat-72b",
@@ -2657,8 +2657,8 @@
       "intelligenceIndex": 37.3,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 126.23,
-      "ttfa": 72.15
+      "speed": 127.14,
+      "ttfa": 91.78
     },
     {
       "slug": "claude-haiku-5-5-low",
@@ -2671,7 +2671,7 @@
       "intelligenceIndex": 29.5,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 176.33,
+      "speed": 173.14,
       "ttfa": 7.17
     },
     {
@@ -2685,8 +2685,8 @@
       "intelligenceIndex": 8.4,
       "priceInput": 0.3,
       "priceOutput": 0.9,
-      "speed": 80.25,
-      "ttfa": 3.68
+      "speed": 93.55,
+      "ttfa": 3.71
     },
     {
       "slug": "solar-pro-2-preview",
@@ -2769,8 +2769,8 @@
       "intelligenceIndex": 26.4,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 39.13,
-      "ttfa": 2.04
+      "speed": 38.01,
+      "ttfa": 1.95
     },
     {
       "slug": "mistral-small-3-2",
@@ -2783,8 +2783,8 @@
       "intelligenceIndex": 7,
       "priceInput": 0.075,
       "priceOutput": 0.2,
-      "speed": 41.89,
-      "ttfa": 1.08
+      "speed": 42.79,
+      "ttfa": 1.09
     },
     {
       "slug": "deepseek-v3",
@@ -2797,8 +2797,8 @@
       "intelligenceIndex": 8.5,
       "priceInput": 0.32,
       "priceOutput": 0.89,
-      "speed": 49.63,
-      "ttfa": 1.06
+      "speed": 53.68,
+      "ttfa": 0.92
     },
     {
       "slug": "claude-opus-5-5-low",
@@ -2811,8 +2811,8 @@
       "intelligenceIndex": 42.3,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 79.33,
-      "ttfa": 7.21
+      "speed": 81.81,
+      "ttfa": 4.9
     },
     {
       "slug": "kimi-k2",
@@ -2825,8 +2825,8 @@
       "intelligenceIndex": 12.7,
       "priceInput": 0.57,
       "priceOutput": 2.3,
-      "speed": 47.57,
-      "ttfa": 1.96
+      "speed": 48.51,
+      "ttfa": 2.01
     },
     {
       "slug": "deepseek-r1-distill-qwen-1-5b",
@@ -2881,8 +2881,8 @@
       "intelligenceIndex": 6.4,
       "priceInput": 0.12,
       "priceOutput": 0.24,
-      "speed": 76.55,
-      "ttfa": 26.96
+      "speed": 81.82,
+      "ttfa": 25.3
     },
     {
       "slug": "sarvam-105b",
@@ -2895,8 +2895,8 @@
       "intelligenceIndex": 8.8,
       "priceInput": 0.042,
       "priceOutput": 0.17,
-      "speed": 197.22,
-      "ttfa": 11.74
+      "speed": 189.37,
+      "ttfa": 12.15
     },
     {
       "slug": "llama-3-1-instruct-405b",
@@ -2923,8 +2923,8 @@
       "intelligenceIndex": 6.6,
       "priceInput": 0.56,
       "priceOutput": 0.56,
-      "speed": 40.23,
-      "ttfa": 2.03
+      "speed": 40.35,
+      "ttfa": 2.01
     },
     {
       "slug": "qwen3-5-35b-a3b",
@@ -2937,8 +2937,8 @@
       "intelligenceIndex": 19.3,
       "priceInput": 0.25,
       "priceOutput": 2,
-      "speed": 148.33,
-      "ttfa": 15.49
+      "speed": 146.36,
+      "ttfa": 15.7
     },
     {
       "slug": "jt-4-1-flash-236b-a21b",
@@ -2965,8 +2965,8 @@
       "intelligenceIndex": 18.3,
       "priceInput": 0.39,
       "priceOutput": 1.17,
-      "speed": 52.44,
-      "ttfa": 1.21
+      "speed": 50.95,
+      "ttfa": 1.12
     },
     {
       "slug": "ring-flash-2-0",
@@ -3007,8 +3007,8 @@
       "intelligenceIndex": 23,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 90.6,
-      "ttfa": 76.52
+      "speed": 88.97,
+      "ttfa": 78.16
     },
     {
       "slug": "mistral-large-3",
@@ -3021,8 +3021,8 @@
       "intelligenceIndex": 9.3,
       "priceInput": 0.5,
       "priceOutput": 1.5,
-      "speed": 79.45,
-      "ttfa": 1.06
+      "speed": 81.37,
+      "ttfa": 1.08
     },
     {
       "slug": "gpt-5-4-non-reasoning",
@@ -3035,8 +3035,8 @@
       "intelligenceIndex": 18.2,
       "priceInput": 2.5,
       "priceOutput": 15,
-      "speed": 70.88,
-      "ttfa": 0.88
+      "speed": 71.3,
+      "ttfa": 0.85
     },
     {
       "slug": "gpt-5-2",
@@ -3049,8 +3049,8 @@
       "intelligenceIndex": 30.4,
       "priceInput": 1.75,
       "priceOutput": 14,
-      "speed": 75.48,
-      "ttfa": 105.64
+      "speed": 73.45,
+      "ttfa": 108.27
     },
     {
       "slug": "apertus-70b-instruct",
@@ -3119,8 +3119,8 @@
       "intelligenceIndex": 22.8,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 52.82,
-      "ttfa": 48.26
+      "speed": 54.42,
+      "ttfa": 46.94
     },
     {
       "slug": "grok-1",
@@ -3161,8 +3161,8 @@
       "intelligenceIndex": 24.7,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 112.22,
-      "ttfa": 32.18
+      "speed": 126.92,
+      "ttfa": 24.64
     },
     {
       "slug": "gemini-3-5-flash-medium",
@@ -3175,8 +3175,8 @@
       "intelligenceIndex": 33.6,
       "priceInput": 1.5,
       "priceOutput": 9,
-      "speed": 207.95,
-      "ttfa": 12.16
+      "speed": 199.37,
+      "ttfa": 12
     },
     {
       "slug": "claude-4-opus",
@@ -3217,7 +3217,7 @@
       "intelligenceIndex": 19.4,
       "priceInput": 0.3,
       "priceOutput": 2.4,
-      "speed": 81.48,
+      "speed": 81.47,
       "ttfa": 5.55
     },
     {
@@ -3245,8 +3245,8 @@
       "intelligenceIndex": 30.1,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 38.23,
-      "ttfa": 56.1
+      "speed": 46.74,
+      "ttfa": 46.51
     },
     {
       "slug": "palm-2",
@@ -3274,7 +3274,7 @@
       "priceInput": 0.35,
       "priceOutput": 0.6,
       "speed": 27.7,
-      "ttfa": 2.83
+      "ttfa": 2.56
     },
     {
       "slug": "grok-4-20-0309-non-reasoning",
@@ -3315,8 +3315,8 @@
       "intelligenceIndex": 42.4,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 96.02,
-      "ttfa": 8.83
+      "speed": 110.23,
+      "ttfa": 10.23
     },
     {
       "slug": "gemma-4-e4b-non-reasoning",
@@ -3329,7 +3329,7 @@
       "intelligenceIndex": 7.5,
       "priceInput": 0.02,
       "priceOutput": 0.1,
-      "speed": 47.19,
+      "speed": 46.57,
       "ttfa": 0.8
     },
     {
@@ -3343,8 +3343,8 @@
       "intelligenceIndex": 27.6,
       "priceInput": 2.5,
       "priceOutput": 15,
-      "speed": 72.1,
-      "ttfa": 2.14
+      "speed": 71.8,
+      "ttfa": 1.92
     },
     {
       "slug": "ling-3-1-flash-1019",
@@ -3385,8 +3385,8 @@
       "intelligenceIndex": 31.9,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 45.61,
-      "ttfa": 21.07
+      "speed": 44.49,
+      "ttfa": 16.36
     },
     {
       "slug": "jamba-1-5-mini",
@@ -3427,8 +3427,8 @@
       "intelligenceIndex": 7,
       "priceInput": 0.8,
       "priceOutput": 3.2,
-      "speed": 128.98,
-      "ttfa": 1.11
+      "speed": 129.94,
+      "ttfa": 1.06
     },
     {
       "slug": "granite-4-0-350m",
@@ -3497,8 +3497,8 @@
       "intelligenceIndex": 17.5,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 113.25,
-      "ttfa": 18.67
+      "speed": 105.41,
+      "ttfa": 20.04
     },
     {
       "slug": "gpt-5-6-luna-medium",
@@ -3511,8 +3511,8 @@
       "intelligenceIndex": 25,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 127.24,
-      "ttfa": 1.84
+      "speed": 116.85,
+      "ttfa": 1.86
     },
     {
       "slug": "grok-4-7",
@@ -3526,7 +3526,7 @@
       "priceInput": 2,
       "priceOutput": 6,
       "speed": 92.66,
-      "ttfa": 36.22
+      "ttfa": 34.68
     },
     {
       "slug": "qwen3-1.7b-instruct-reasoning",
@@ -3553,8 +3553,8 @@
       "intelligenceIndex": 15.6,
       "priceInput": 0.25,
       "priceOutput": 1.5,
-      "speed": 380.89,
-      "ttfa": 4.7
+      "speed": 363.24,
+      "ttfa": 4.78
     },
     {
       "slug": "kimi-linear-48b-a3b-instruct",
@@ -3609,8 +3609,8 @@
       "intelligenceIndex": 32.5,
       "priceInput": 1.75,
       "priceOutput": 14,
-      "speed": 86.61,
-      "ttfa": 60.62
+      "speed": 97.82,
+      "ttfa": 54.85
     },
     {
       "slug": "mistral-medium-3",
@@ -3623,8 +3623,8 @@
       "intelligenceIndex": 9,
       "priceInput": 0.4,
       "priceOutput": 2,
-      "speed": 46.27,
-      "ttfa": 2.26
+      "speed": 46.04,
+      "ttfa": 2.27
     },
     {
       "slug": "lfm2-5-1-2b-thinking",
@@ -3665,8 +3665,8 @@
       "intelligenceIndex": 26.1,
       "priceInput": 1.285,
       "priceOutput": 4.07,
-      "speed": 69.57,
-      "ttfa": 56.26
+      "speed": 72.82,
+      "ttfa": 53.79
     },
     {
       "slug": "o1",
@@ -3707,8 +3707,8 @@
       "intelligenceIndex": 22.9,
       "priceInput": 0.6,
       "priceOutput": 2.7,
-      "speed": 152.62,
-      "ttfa": 16.15
+      "speed": 158.54,
+      "ttfa": 15.53
     },
     {
       "slug": "gpt-5-4-pro",
@@ -3735,8 +3735,8 @@
       "intelligenceIndex": 19.1,
       "priceInput": 0.75,
       "priceOutput": 2.95,
-      "speed": 76.54,
-      "ttfa": 28.91
+      "speed": 75.52,
+      "ttfa": 29.07
     },
     {
       "slug": "nova-lite",
@@ -3749,8 +3749,8 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.06,
       "priceOutput": 0.24,
-      "speed": 171.43,
-      "ttfa": 0.91
+      "speed": 171.13,
+      "ttfa": 0.88
     },
     {
       "slug": "seed-oss-36b-instruct",
@@ -3763,8 +3763,8 @@
       "intelligenceIndex": 12.1,
       "priceInput": 0.21,
       "priceOutput": 0.57,
-      "speed": 38.87,
-      "ttfa": 54.35
+      "speed": 38.9,
+      "ttfa": 54.31
     },
     {
       "slug": "gpt-4-5",
@@ -3791,8 +3791,8 @@
       "intelligenceIndex": 24.9,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 171.78,
-      "ttfa": 11.46
+      "speed": 176.34,
+      "ttfa": 10.25
     },
     {
       "slug": "glm-4-5-air",
@@ -3805,8 +3805,8 @@
       "intelligenceIndex": 11.1,
       "priceInput": 0.17,
       "priceOutput": 0.98,
-      "speed": 76.5,
-      "ttfa": 28.57
+      "speed": 83.43,
+      "ttfa": 26.38
     },
     {
       "slug": "qwen3-5-2b",
@@ -3862,7 +3862,7 @@
       "priceInput": 0.435,
       "priceOutput": 0.87,
       "speed": 101.06,
-      "ttfa": 21.45
+      "ttfa": 21.41
     },
     {
       "slug": "granite-4-0-h-small",
@@ -3917,8 +3917,8 @@
       "intelligenceIndex": 40.2,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 41.74,
-      "ttfa": 50.61
+      "speed": 40.45,
+      "ttfa": 52.28
     },
     {
       "slug": "grok-4-3-medium",
@@ -3931,8 +3931,8 @@
       "intelligenceIndex": 24.8,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 107.64,
-      "ttfa": 14.29
+      "speed": 98.49,
+      "ttfa": 15.91
     },
     {
       "slug": "gpt-5-medium",
@@ -3945,8 +3945,8 @@
       "intelligenceIndex": 22.9,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 87.73,
-      "ttfa": 21.74
+      "speed": 98.19,
+      "ttfa": 24.17
     },
     {
       "slug": "grok-4",
@@ -3959,8 +3959,8 @@
       "intelligenceIndex": 22.5,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 76.88,
-      "ttfa": 6.64
+      "speed": 76.73,
+      "ttfa": 7.4
     },
     {
       "slug": "sonar",
@@ -3987,8 +3987,8 @@
       "intelligenceIndex": 5.4,
       "priceInput": 0.345,
       "priceOutput": 0.345,
-      "speed": 22.87,
-      "ttfa": 1.29
+      "speed": 24.57,
+      "ttfa": 1.34
     },
     {
       "slug": "deepseek-r1-qwen3-8b",
@@ -4071,8 +4071,8 @@
       "intelligenceIndex": 13.4,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 182.15,
-      "ttfa": 27.57
+      "speed": 190.51,
+      "ttfa": 27.71
     },
     {
       "slug": "gemini-2-5-pro-03-25",
@@ -4099,8 +4099,8 @@
       "intelligenceIndex": 24.1,
       "priceInput": 0.1,
       "priceOutput": 0.4,
-      "speed": 95.22,
-      "ttfa": 22.85
+      "speed": 106.51,
+      "ttfa": 20.64
     },
     {
       "slug": "nvidia-nemotron-3-super-120b-a12b",
@@ -4113,8 +4113,8 @@
       "intelligenceIndex": 12.8,
       "priceInput": 0.3,
       "priceOutput": 0.9,
-      "speed": 158.7,
-      "ttfa": 13.95
+      "speed": 171.61,
+      "ttfa": 13
     },
     {
       "slug": "gpt-6-luna-non-reasoning",
@@ -4127,8 +4127,8 @@
       "intelligenceIndex": 18.5,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 115.61,
-      "ttfa": 0.87
+      "speed": 120.16,
+      "ttfa": 0.86
     },
     {
       "slug": "minicpm5-2b",
@@ -4155,7 +4155,7 @@
       "intelligenceIndex": 14.2,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 103.72,
+      "speed": 105.73,
       "ttfa": 0.52
     },
     {
@@ -4169,8 +4169,8 @@
       "intelligenceIndex": 13.1,
       "priceInput": 0.03,
       "priceOutput": 0.15,
-      "speed": 15.99,
-      "ttfa": 126.03
+      "speed": 19.28,
+      "ttfa": 104.66
     },
     {
       "slug": "magistral-medium",
@@ -4197,8 +4197,8 @@
       "intelligenceIndex": 15.3,
       "priceInput": 0.6,
       "priceOutput": 2.5,
-      "speed": 48.23,
-      "ttfa": 1.59
+      "speed": 49.6,
+      "ttfa": 1.7
     },
     {
       "slug": "qwen3-8-27b-medium",
@@ -4211,8 +4211,8 @@
       "intelligenceIndex": 27.6,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 48.96,
-      "ttfa": 44.79
+      "speed": 48.05,
+      "ttfa": 45.63
     },
     {
       "slug": "kimi-k3-1-pro",
@@ -4225,8 +4225,8 @@
       "intelligenceIndex": 55.1,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 72.22,
-      "ttfa": 30.78
+      "speed": 57.53,
+      "ttfa": 37.83
     },
     {
       "slug": "motif-2-12-7b",
@@ -4253,8 +4253,8 @@
       "intelligenceIndex": 15.2,
       "priceInput": 0.375,
       "priceOutput": 2.25,
-      "speed": 152.07,
-      "ttfa": 1.98
+      "speed": 146.87,
+      "ttfa": 2.04
     },
     {
       "slug": "ministral-3-3b",
@@ -4267,8 +4267,8 @@
       "intelligenceIndex": 4.8,
       "priceInput": 0.1,
       "priceOutput": 0.1,
-      "speed": 207.33,
-      "ttfa": 0.68
+      "speed": 207.87,
+      "ttfa": 0.66
     },
     {
       "slug": "lfm2-8b-a1b",
@@ -4309,8 +4309,8 @@
       "intelligenceIndex": 30.3,
       "priceInput": 0.4,
       "priceOutput": 1.2,
-      "speed": 336.69,
-      "ttfa": 6.75
+      "speed": 361.98,
+      "ttfa": 6.2
     },
     {
       "slug": "qwen3-7-max",
@@ -4323,8 +4323,8 @@
       "intelligenceIndex": 29.5,
       "priceInput": 2.5,
       "priceOutput": 7.5,
-      "speed": 201.07,
-      "ttfa": 14.13
+      "speed": 200.51,
+      "ttfa": 14.18
     },
     {
       "slug": "glm-4-6-reasoning",
@@ -4337,8 +4337,8 @@
       "intelligenceIndex": 18.5,
       "priceInput": 0.55,
       "priceOutput": 2.2,
-      "speed": 32.77,
-      "ttfa": 65.58
+      "speed": 33.35,
+      "ttfa": 64.41
     },
     {
       "slug": "gpt-4",
@@ -4365,8 +4365,8 @@
       "intelligenceIndex": 9.9,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 202.65,
-      "ttfa": 0.36
+      "speed": 198.1,
+      "ttfa": 0.37
     },
     {
       "slug": "llama-2-chat-13b",
@@ -4393,8 +4393,8 @@
       "intelligenceIndex": 33.8,
       "priceInput": 5,
       "priceOutput": 30,
-      "speed": 76.46,
-      "ttfa": 3.19
+      "speed": 78.33,
+      "ttfa": 4.78
     },
     {
       "slug": "hermes-4-llama-3-1-70b-reasoning",
@@ -4421,8 +4421,8 @@
       "intelligenceIndex": 19.5,
       "priceInput": 0.2,
       "priceOutput": 1.15,
-      "speed": 165.49,
-      "ttfa": 14.51
+      "speed": 137.85,
+      "ttfa": 17.03
     },
     {
       "slug": "ling-3-0-flash-fin",
@@ -4477,8 +4477,8 @@
       "intelligenceIndex": 17,
       "priceInput": 1.75,
       "priceOutput": 14,
-      "speed": 66.24,
-      "ttfa": 0.77
+      "speed": 68.93,
+      "ttfa": 0.79
     },
     {
       "slug": "gemma-4-26b-a4b",
@@ -4491,8 +4491,8 @@
       "intelligenceIndex": 16.7,
       "priceInput": 0.1,
       "priceOutput": 0.34,
-      "speed": 81.55,
-      "ttfa": 25.48
+      "speed": 90.56,
+      "ttfa": 23.01
     },
     {
       "slug": "deepseek-v4-pro-0424-non-reasoning",
@@ -4505,8 +4505,8 @@
       "intelligenceIndex": 20.8,
       "priceInput": 0.435,
       "priceOutput": 0.87,
-      "speed": 93.52,
-      "ttfa": 1.64
+      "speed": 100.73,
+      "ttfa": 1.72
     },
     {
       "slug": "nvidia-nemotron-nano-12b-v2-vl-reasoning",
@@ -4533,8 +4533,8 @@
       "intelligenceIndex": 39.2,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 77.86,
-      "ttfa": 3.22
+      "speed": 75.34,
+      "ttfa": 4.17
     },
     {
       "slug": "gpt-5-5-non-reasoning",
@@ -4547,8 +4547,8 @@
       "intelligenceIndex": 23.2,
       "priceInput": 5,
       "priceOutput": 30,
-      "speed": 78.34,
-      "ttfa": 1.06
+      "speed": 78.57,
+      "ttfa": 0.96
     },
     {
       "slug": "qwen3-5-omni-flash",
@@ -4561,7 +4561,7 @@
       "intelligenceIndex": 12.5,
       "priceInput": 0.1,
       "priceOutput": 0.8,
-      "speed": 233.66,
+      "speed": 231.68,
       "ttfa": 1.79
     },
     {
@@ -4575,8 +4575,8 @@
       "intelligenceIndex": 38.1,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 140.34,
-      "ttfa": 77.99
+      "speed": 138.46,
+      "ttfa": 78.22
     },
     {
       "slug": "glm-4-7",
@@ -4589,8 +4589,8 @@
       "intelligenceIndex": 22.2,
       "priceInput": 0.525,
       "priceOutput": 2.1,
-      "speed": 35.82,
-      "ttfa": 58.01
+      "speed": 35.75,
+      "ttfa": 57.64
     },
     {
       "slug": "nova-2-0-lite-reasoning-low",
@@ -4603,8 +4603,8 @@
       "intelligenceIndex": 11.8,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 175.02,
-      "ttfa": 20.17
+      "speed": 172.73,
+      "ttfa": 20.75
     },
     {
       "slug": "magistral-small-2509",
@@ -4617,8 +4617,8 @@
       "intelligenceIndex": 8.6,
       "priceInput": 0.5,
       "priceOutput": 1.5,
-      "speed": 78.18,
-      "ttfa": 27.06
+      "speed": 78.14,
+      "ttfa": 27.07
     },
     {
       "slug": "gemma-4-26b-a4b-non-reasoning",
@@ -4631,7 +4631,7 @@
       "intelligenceIndex": 13.1,
       "priceInput": 0.115,
       "priceOutput": 0.4,
-      "speed": 96.72,
+      "speed": 102.62,
       "ttfa": 0.96
     },
     {
@@ -4645,8 +4645,8 @@
       "intelligenceIndex": 48.1,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 53.17,
-      "ttfa": 11.44
+      "speed": 53.82,
+      "ttfa": 14.36
     },
     {
       "slug": "ministral-3-14b",
@@ -4659,8 +4659,8 @@
       "intelligenceIndex": 6,
       "priceInput": 0.2,
       "priceOutput": 0.2,
-      "speed": 83,
-      "ttfa": 0.95
+      "speed": 80.59,
+      "ttfa": 0.97
     },
     {
       "slug": "k-exaone",
@@ -4716,7 +4716,7 @@
       "priceInput": 0.3,
       "priceOutput": 1.2,
       "speed": 222.88,
-      "ttfa": 10.59
+      "ttfa": 10.56
     },
     {
       "slug": "gpt-4-1-nano",
@@ -4729,8 +4729,8 @@
       "intelligenceIndex": 7.8,
       "priceInput": 0.1,
       "priceOutput": 0.4,
-      "speed": 218.84,
-      "ttfa": 0.68
+      "speed": 217.22,
+      "ttfa": 0.66
     },
     {
       "slug": "llama-3-1-nemotron-instruct-70b",
@@ -4757,8 +4757,8 @@
       "intelligenceIndex": 6.9,
       "priceInput": 0.035,
       "priceOutput": 0.065,
-      "speed": 136.25,
-      "ttfa": 0.94
+      "speed": 137.9,
+      "ttfa": 0.92
     },
     {
       "slug": "lfm2-2-6b",
@@ -4785,7 +4785,7 @@
       "intelligenceIndex": 24.7,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 300,
+      "speed": 274.34,
       "ttfa": 0.89
     },
     {
@@ -4827,8 +4827,8 @@
       "intelligenceIndex": 9.7,
       "priceInput": 0.24,
       "priceOutput": 0.9,
-      "speed": 117.34,
-      "ttfa": 0.66
+      "speed": 125.72,
+      "ttfa": 0.64
     },
     {
       "slug": "command-r-plus-04-2024",
@@ -4883,8 +4883,8 @@
       "intelligenceIndex": 12.3,
       "priceInput": 0.25,
       "priceOutput": 0.75,
-      "speed": 689.38,
-      "ttfa": 3.71
+      "speed": 714.09,
+      "ttfa": 3.63
     },
     {
       "slug": "gpt-4-turbo",
@@ -4897,8 +4897,8 @@
       "intelligenceIndex": 7,
       "priceInput": 10,
       "priceOutput": 30,
-      "speed": 32.96,
-      "ttfa": 2.99
+      "speed": 32.81,
+      "ttfa": 2.89
     },
     {
       "slug": "nova-2-0-lite",
@@ -4911,8 +4911,8 @@
       "intelligenceIndex": 8.7,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 175.98,
-      "ttfa": 1.07
+      "speed": 183.12,
+      "ttfa": 1.03
     },
     {
       "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
@@ -4925,8 +4925,8 @@
       "intelligenceIndex": 8.9,
       "priceInput": 0.05,
       "priceOutput": 0.2,
-      "speed": 233.17,
-      "ttfa": 9.53
+      "speed": 240.46,
+      "ttfa": 9.26
     },
     {
       "slug": "deepseek-v4-flash-vision",
@@ -4939,8 +4939,8 @@
       "intelligenceIndex": 34.8,
       "priceInput": 0.44,
       "priceOutput": 1.32,
-      "speed": 185.29,
-      "ttfa": 12.31
+      "speed": 173.9,
+      "ttfa": 13.08
     },
     {
       "slug": "deepseek-llm-67b-chat",
@@ -5010,7 +5010,7 @@
       "priceInput": 0.75,
       "priceOutput": 3.75,
       "speed": 202.36,
-      "ttfa": 14.21
+      "ttfa": 15.55
     },
     {
       "slug": "gemini-3-flash",
@@ -5023,8 +5023,8 @@
       "intelligenceIndex": 17.9,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 211.12,
-      "ttfa": 0.92
+      "speed": 210.32,
+      "ttfa": 0.9
     },
     {
       "slug": "jamba-1-7-large",
@@ -5051,8 +5051,8 @@
       "intelligenceIndex": 38.8,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 71.79,
-      "ttfa": 10.51
+      "speed": 62.2,
+      "ttfa": 11.2
     },
     {
       "slug": "mistral-saba",
@@ -5121,8 +5121,8 @@
       "intelligenceIndex": 28.3,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 73.92,
-      "ttfa": 0.91
+      "speed": 72.44,
+      "ttfa": 0.93
     },
     {
       "slug": "gemini-3-flash-reasoning",
@@ -5135,8 +5135,8 @@
       "intelligenceIndex": 26.3,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 216,
-      "ttfa": 5.73
+      "speed": 211.14,
+      "ttfa": 5.51
     },
     {
       "slug": "claude-haiku-5-5",
@@ -5149,7 +5149,7 @@
       "intelligenceIndex": 43.4,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 234.47,
+      "speed": 234.22,
       "ttfa": 316.34
     },
     {
@@ -5163,8 +5163,8 @@
       "intelligenceIndex": 32.9,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 123.04,
-      "ttfa": 7.09
+      "speed": 118.91,
+      "ttfa": 9.56
     },
     {
       "slug": "nemotron-3-5-bolt-74b-a9b",
@@ -5205,8 +5205,8 @@
       "intelligenceIndex": 26.2,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 49.52,
-      "ttfa": 44.3
+      "speed": 48.69,
+      "ttfa": 44.97
     },
     {
       "slug": "solar-open2-250b",
@@ -5233,8 +5233,8 @@
       "intelligenceIndex": 11.1,
       "priceInput": 0,
       "priceOutput": 0,
-      "speed": 57.4,
-      "ttfa": 37.36
+      "speed": 57.91,
+      "ttfa": 37.15
     },
     {
       "slug": "qwen3-30b-a3b-2507",
@@ -5247,8 +5247,8 @@
       "intelligenceIndex": 7.5,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 185.02,
-      "ttfa": 0.95
+      "speed": 201.4,
+      "ttfa": 0.94
     },
     {
       "slug": "gpt-5-low",
@@ -5261,8 +5261,8 @@
       "intelligenceIndex": 20.8,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 75.25,
-      "ttfa": 7.8
+      "speed": 87.45,
+      "ttfa": 7.9
     },
     {
       "slug": "celeris-1",
@@ -5275,8 +5275,8 @@
       "intelligenceIndex": 6.3,
       "priceInput": 0.2,
       "priceOutput": 0.7,
-      "speed": 1548.76,
-      "ttfa": 0.55
+      "speed": 1605.42,
+      "ttfa": 0.56
     },
     {
       "slug": "qwen3-max-thinking",
@@ -5331,8 +5331,8 @@
       "intelligenceIndex": 34.2,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 115.65,
-      "ttfa": 2.23
+      "speed": 119.16,
+      "ttfa": 2.08
     },
     {
       "slug": "glm-4-7-non-reasoning",
@@ -5345,8 +5345,8 @@
       "intelligenceIndex": 17.4,
       "priceInput": 0.525,
       "priceOutput": 2.1,
-      "speed": 35.63,
-      "ttfa": 1.72
+      "speed": 36.82,
+      "ttfa": 1.65
     },
     {
       "slug": "a-x-k2",
@@ -5401,8 +5401,8 @@
       "intelligenceIndex": 7.5,
       "priceInput": 1,
       "priceOutput": 3,
-      "speed": 40.96,
-      "ttfa": 51.13
+      "speed": 42.98,
+      "ttfa": 48.83
     },
     {
       "slug": "mimo-v2-flash",
@@ -5443,8 +5443,8 @@
       "intelligenceIndex": 36,
       "priceInput": 1.32,
       "priceOutput": 3.96,
-      "speed": 100.97,
-      "ttfa": 21.46
+      "speed": 103.43,
+      "ttfa": 21.09
     },
     {
       "slug": "claude-instant",
@@ -5486,7 +5486,7 @@
       "priceInput": 1.1,
       "priceOutput": 4.4,
       "speed": 143.71,
-      "ttfa": 25.08
+      "ttfa": 26.1
     },
     {
       "slug": "gpt-5-2-medium",
@@ -5527,8 +5527,8 @@
       "intelligenceIndex": 18.2,
       "priceInput": 0.375,
       "priceOutput": 2.25,
-      "speed": 135,
-      "ttfa": 41.95
+      "speed": 131.36,
+      "ttfa": 43.11
     },
     {
       "slug": "gpt-5-6-luna-xhigh",
@@ -5541,8 +5541,8 @@
       "intelligenceIndex": 34.6,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 124.12,
-      "ttfa": 23.64
+      "speed": 119.5,
+      "ttfa": 31.7
     },
     {
       "slug": "gemini-2-5-flash-preview-09-2025",
@@ -5583,8 +5583,8 @@
       "intelligenceIndex": 7.8,
       "priceInput": 0.14,
       "priceOutput": 0.57,
-      "speed": 4.78,
-      "ttfa": 2.53
+      "speed": 4.54,
+      "ttfa": 2.54
     },
     {
       "slug": "gpt-5-4-nano-medium",
@@ -5597,8 +5597,8 @@
       "intelligenceIndex": 20,
       "priceInput": 0.2,
       "priceOutput": 1.25,
-      "speed": 167.36,
-      "ttfa": 3.54
+      "speed": 171.87,
+      "ttfa": 4.4
     },
     {
       "slug": "apertus-8b-instruct",
@@ -5611,8 +5611,8 @@
       "intelligenceIndex": 4.8,
       "priceInput": 0.1,
       "priceOutput": 0.2,
-      "speed": 130.85,
-      "ttfa": 3.22
+      "speed": 132.86,
+      "ttfa": 3.52
     },
     {
       "slug": "deepseek-v4-flash-0420-high",
@@ -5667,8 +5667,8 @@
       "intelligenceIndex": 40.9,
       "priceInput": 0.75,
       "priceOutput": 3.75,
-      "speed": 138.21,
-      "ttfa": 25.7
+      "speed": 136.88,
+      "ttfa": 27.26
     },
     {
       "slug": "gpt-5-6-sol-high",
@@ -5681,8 +5681,8 @@
       "intelligenceIndex": 42.3,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 84.33,
-      "ttfa": 7.39
+      "speed": 82.5,
+      "ttfa": 7.55
     },
     {
       "slug": "gpt-3-5-turbo-0613",
@@ -5709,8 +5709,8 @@
       "intelligenceIndex": 7.7,
       "priceInput": 2.5,
       "priceOutput": 10,
-      "speed": 137.05,
-      "ttfa": 1.06
+      "speed": 138.35,
+      "ttfa": 1.05
     },
     {
       "slug": "qwen3-6-27b",
@@ -5723,8 +5723,8 @@
       "intelligenceIndex": 21.4,
       "priceInput": 0.6,
       "priceOutput": 3.6,
-      "speed": 57.26,
-      "ttfa": 102.71
+      "speed": 57.29,
+      "ttfa": 102.65
     },
     {
       "slug": "nemotron-3-nano-omni-30b-a3b",
@@ -5737,8 +5737,8 @@
       "intelligenceIndex": 10.3,
       "priceInput": 0.4,
       "priceOutput": 1.365,
-      "speed": 234.26,
-      "ttfa": 9.32
+      "speed": 231.38,
+      "ttfa": 9.45
     },
     {
       "slug": "hy3-preview",
@@ -5765,8 +5765,8 @@
       "intelligenceIndex": 25.8,
       "priceInput": 0.95,
       "priceOutput": 4,
-      "speed": 60.71,
-      "ttfa": 39.51
+      "speed": 63.27,
+      "ttfa": 38.01
     },
     {
       "slug": "gemini-1-0-pro",
@@ -5793,8 +5793,8 @@
       "intelligenceIndex": 39.9,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 42.56,
-      "ttfa": 49.97
+      "speed": 40.83,
+      "ttfa": 51.99
     },
     {
       "slug": "solar-pro-2-preview-reasoning",
@@ -5821,8 +5821,8 @@
       "intelligenceIndex": 12.5,
       "priceInput": 0.05,
       "priceOutput": 0.4,
-      "speed": 141.56,
-      "ttfa": 31.24
+      "speed": 144.1,
+      "ttfa": 37.1
     },
     {
       "slug": "deepseek-coder-v2",
@@ -5877,8 +5877,8 @@
       "intelligenceIndex": 14,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 92.48,
-      "ttfa": 0.63
+      "speed": 95.59,
+      "ttfa": 0.7
     },
     {
       "slug": "claude-4-5-sonnet-thinking",
@@ -5891,8 +5891,8 @@
       "intelligenceIndex": 20.7,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 47.39,
-      "ttfa": 11.54
+      "speed": 48.23,
+      "ttfa": 10.49
     },
     {
       "slug": "claude-4-5-sonnet",
@@ -5905,8 +5905,8 @@
       "intelligenceIndex": 19.3,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 46.65,
-      "ttfa": 1.04
+      "speed": 46.28,
+      "ttfa": 1.03
     },
     {
       "slug": "granite-4-1-3b",
@@ -5947,8 +5947,8 @@
       "intelligenceIndex": 9.3,
       "priceInput": 0.25,
       "priceOutput": 0.92,
-      "speed": 51.79,
-      "ttfa": 1.06
+      "speed": 51.12,
+      "ttfa": 1.04
     },
     {
       "slug": "jamba-1-6-large",
@@ -5975,7 +5975,7 @@
       "intelligenceIndex": 24.2,
       "priceInput": 1.38,
       "priceOutput": 4.4,
-      "speed": 63.75,
+      "speed": 67.13,
       "ttfa": 1.72
     },
     {
@@ -6017,8 +6017,8 @@
       "intelligenceIndex": 14.9,
       "priceInput": 0.575,
       "priceOutput": 2.2,
-      "speed": 34.66,
-      "ttfa": 5.25
+      "speed": 35.1,
+      "ttfa": 5.38
     },
     {
       "slug": "grok-4-3",
@@ -6031,8 +6031,8 @@
       "intelligenceIndex": 24.9,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 103.08,
-      "ttfa": 20.33
+      "speed": 103.18,
+      "ttfa": 23
     },
     {
       "slug": "olmo-3-1-32b-instruct",
@@ -6073,7 +6073,7 @@
       "intelligenceIndex": 5.5,
       "priceInput": 0.15,
       "priceOutput": 0.15,
-      "speed": 116.77,
+      "speed": 118.23,
       "ttfa": 0.88
     },
     {
@@ -6088,7 +6088,7 @@
       "priceInput": 2,
       "priceOutput": 10,
       "speed": 108.05,
-      "ttfa": 27.33
+      "ttfa": 26.07
     },
     {
       "slug": "llama-3-3-instruct-70b",
@@ -6101,8 +6101,8 @@
       "intelligenceIndex": 7.7,
       "priceInput": 0.655,
       "priceOutput": 0.715,
-      "speed": 87.77,
-      "ttfa": 1.77
+      "speed": 89.54,
+      "ttfa": 1.75
     },
     {
       "slug": "nemotron-cascade-2-30b-a3b",
@@ -6143,8 +6143,8 @@
       "intelligenceIndex": 41.8,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 61.77,
-      "ttfa": 29.69
+      "speed": 60.2,
+      "ttfa": 29.6
     },
     {
       "slug": "muse-spark-1-3",
@@ -6157,8 +6157,8 @@
       "intelligenceIndex": 48.1,
       "priceInput": 1.25,
       "priceOutput": 4.25,
-      "speed": 126.6,
-      "ttfa": 88.69
+      "speed": 146.11,
+      "ttfa": 72.44
     },
     {
       "slug": "claude-sonnet-5-xhigh",
@@ -6171,7 +6171,7 @@
       "intelligenceIndex": 34.4,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 70.09,
+      "speed": 68.02,
       "ttfa": 13.72
     },
     {
@@ -6185,8 +6185,8 @@
       "intelligenceIndex": 39.8,
       "priceInput": 0.15,
       "priceOutput": 0.47,
-      "speed": 51.56,
-      "ttfa": 40.95
+      "speed": 51.65,
+      "ttfa": 40.81
     },
     {
       "slug": "claude-fable-5-1-xhigh",
@@ -6199,8 +6199,8 @@
       "intelligenceIndex": 53.2,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 64.18,
-      "ttfa": 60.95
+      "speed": 62.74,
+      "ttfa": 63.44
     },
     {
       "slug": "gpt-5-6-terra-non-reasoning",
@@ -6213,8 +6213,8 @@
       "intelligenceIndex": 20.8,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 114.78,
-      "ttfa": 0.73
+      "speed": 115.36,
+      "ttfa": 0.75
     },
     {
       "slug": "minimax-m1-80k",
@@ -6227,8 +6227,8 @@
       "intelligenceIndex": 11.7,
       "priceInput": 0.55,
       "priceOutput": 2.2,
-      "speed": 96.94,
-      "ttfa": 22.45
+      "speed": 96.29,
+      "ttfa": 22.46
     },
     {
       "slug": "llama-3-2-instruct-90b-vision",
@@ -6269,8 +6269,8 @@
       "intelligenceIndex": 51.2,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 59.01,
-      "ttfa": 25.55
+      "speed": 58,
+      "ttfa": 19.9
     },
     {
       "slug": "qwen3-8b-instruct-reasoning",
@@ -6311,8 +6311,8 @@
       "intelligenceIndex": 38,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 111.85,
-      "ttfa": 7.49
+      "speed": 118.49,
+      "ttfa": 12.36
     },
     {
       "slug": "k2-horizon-0-9b",
@@ -6367,8 +6367,8 @@
       "intelligenceIndex": 10.2,
       "priceInput": 0.4,
       "priceOutput": 1.6,
-      "speed": 156.28,
-      "ttfa": 0.85
+      "speed": 162.37,
+      "ttfa": 0.88
     },
     {
       "slug": "phi-4-mini",
@@ -6381,8 +6381,8 @@
       "intelligenceIndex": 6.3,
       "priceInput": 0.075,
       "priceOutput": 0.3,
-      "speed": 45.54,
-      "ttfa": 0.82
+      "speed": 45.02,
+      "ttfa": 0.84
     },
     {
       "slug": "grok-beta",
@@ -6423,8 +6423,8 @@
       "intelligenceIndex": 10,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 111.15,
-      "ttfa": 1
+      "speed": 115.02,
+      "ttfa": 1.03
     },
     {
       "slug": "ring-1t",
@@ -6465,8 +6465,8 @@
       "intelligenceIndex": 47.8,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 48.62,
-      "ttfa": 3.96
+      "speed": 50.42,
+      "ttfa": 3.89
     },
     {
       "slug": "motif-0714",
@@ -6507,8 +6507,8 @@
       "intelligenceIndex": 45.8,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 51.98,
-      "ttfa": 2.29
+      "speed": 52.91,
+      "ttfa": 2.32
     },
     {
       "slug": "gemini-3-deep-think",
@@ -6549,8 +6549,8 @@
       "intelligenceIndex": 23.5,
       "priceInput": 0.6,
       "priceOutput": 3,
-      "speed": 68.38,
-      "ttfa": 45.27
+      "speed": 85.27,
+      "ttfa": 36.53
     },
     {
       "slug": "ling-3-1-flash",
@@ -6563,8 +6563,8 @@
       "intelligenceIndex": 41.1,
       "priceInput": 0.3,
       "priceOutput": 0.9,
-      "speed": 215.94,
-      "ttfa": 11.22
+      "speed": 213.09,
+      "ttfa": 11.26
     },
     {
       "slug": "claude-4-5-haiku-reasoning",
@@ -6577,8 +6577,8 @@
       "intelligenceIndex": 16.9,
       "priceInput": 1,
       "priceOutput": 5,
-      "speed": 94.03,
-      "ttfa": 17.04
+      "speed": 94.68,
+      "ttfa": 18.42
     },
     {
       "slug": "granite-4-0-h-350m",
@@ -6675,8 +6675,8 @@
       "intelligenceIndex": 13.1,
       "priceInput": 1.85,
       "priceOutput": 2.75,
-      "speed": 33.5,
-      "ttfa": 60.83
+      "speed": 33.01,
+      "ttfa": 61.76
     },
     {
       "slug": "qwen3-7-plus",
@@ -6689,8 +6689,8 @@
       "intelligenceIndex": 25.2,
       "priceInput": 0.4,
       "priceOutput": 1.6,
-      "speed": 59.27,
-      "ttfa": 36.03
+      "speed": 56.93,
+      "ttfa": 37.43
     },
     {
       "slug": "gpt-5-4",
@@ -6703,8 +6703,8 @@
       "intelligenceIndex": 39,
       "priceInput": 2.5,
       "priceOutput": 15,
-      "speed": 99.73,
-      "ttfa": 125.72
+      "speed": 99.45,
+      "ttfa": 132.52
     },
     {
       "slug": "gemma-3n-e2b",
@@ -6759,8 +6759,8 @@
       "intelligenceIndex": 32.1,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 125.87,
-      "ttfa": 7.61
+      "speed": 119.06,
+      "ttfa": 6.83
     },
     {
       "slug": "llama-3-instruct-70b",
@@ -6787,8 +6787,8 @@
       "intelligenceIndex": 5.8,
       "priceInput": 0.2,
       "priceOutput": 0.6,
-      "speed": 202.44,
-      "ttfa": 1.12
+      "speed": 203.51,
+      "ttfa": 1.05
     },
     {
       "slug": "devstral-medium",
@@ -6899,8 +6899,8 @@
       "intelligenceIndex": 6.5,
       "priceInput": 0.18,
       "priceOutput": 0.66,
-      "speed": 102.66,
-      "ttfa": 0.83
+      "speed": 118.36,
+      "ttfa": 0.78
     },
     {
       "slug": "granite-4-2-8b",
@@ -6913,8 +6913,8 @@
       "intelligenceIndex": 11.1,
       "priceInput": 0.06,
       "priceOutput": 0.25,
-      "speed": 86.62,
-      "ttfa": 23.81
+      "speed": 54.1,
+      "ttfa": 37.75
     },
     {
       "slug": "gpt-5-4-mini-non-reasoning",
@@ -6927,8 +6927,8 @@
       "intelligenceIndex": 11.1,
       "priceInput": 0.75,
       "priceOutput": 4.5,
-      "speed": 165.62,
-      "ttfa": 0.65
+      "speed": 199.35,
+      "ttfa": 0.68
     },
     {
       "slug": "ernie-4-5-300b-a47b",
@@ -6969,7 +6969,7 @@
       "intelligenceIndex": 34.5,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 184.66,
+      "speed": 179.12,
       "ttfa": 8.11
     },
     {
@@ -6997,8 +6997,8 @@
       "intelligenceIndex": 7.2,
       "priceInput": 0.24,
       "priceOutput": 0.54,
-      "speed": 22.19,
-      "ttfa": 91.89
+      "speed": 27.5,
+      "ttfa": 74.65
     },
     {
       "slug": "qwen3-8-27b",
@@ -7011,8 +7011,8 @@
       "intelligenceIndex": 33.7,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 44.66,
-      "ttfa": 48.66
+      "speed": 44.45,
+      "ttfa": 48.87
     },
     {
       "slug": "motif-3",
@@ -7067,8 +7067,8 @@
       "intelligenceIndex": 45.4,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 41.8,
-      "ttfa": 50.78
+      "speed": 39.96,
+      "ttfa": 52.88
     },
     {
       "slug": "gpt-5-5-high",
@@ -7081,8 +7081,8 @@
       "intelligenceIndex": 37,
       "priceInput": 5,
       "priceOutput": 30,
-      "speed": 82.18,
-      "ttfa": 14.2
+      "speed": 79.19,
+      "ttfa": 14.06
     },
     {
       "slug": "claude-sonnet-5-5",
@@ -7095,8 +7095,8 @@
       "intelligenceIndex": 56,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 132.71,
-      "ttfa": 354.26
+      "speed": 133.91,
+      "ttfa": 363.89
     },
     {
       "slug": "llama-3-1-nemotron-nano-4b-reasoning",
@@ -7137,8 +7137,8 @@
       "intelligenceIndex": 25.3,
       "priceInput": 0.136,
       "priceOutput": 0.555,
-      "speed": 82.39,
-      "ttfa": 27.05
+      "speed": 80.7,
+      "ttfa": 27.54
     },
     {
       "slug": "gpt-6-1-sol",
@@ -7151,8 +7151,8 @@
       "intelligenceIndex": 51.8,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 57.42,
-      "ttfa": 207.84
+      "speed": 58.82,
+      "ttfa": 215.69
     },
     {
       "slug": "deepseek-r1-distill-qwen-14b",
@@ -7291,8 +7291,8 @@
       "intelligenceIndex": 7.7,
       "priceInput": 0.475,
       "priceOutput": 0.495,
-      "speed": 27.43,
-      "ttfa": 3.99
+      "speed": 26.05,
+      "ttfa": 4.04
     },
     {
       "slug": "o1-mini",
@@ -7333,8 +7333,8 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 100.53,
-      "ttfa": 1.13
+      "speed": 99.25,
+      "ttfa": 1.09
     },
     {
       "slug": "trinity-large-thinking",
@@ -7347,8 +7347,8 @@
       "intelligenceIndex": 10.8,
       "priceInput": 0.25,
       "priceOutput": 0.8,
-      "speed": 357.13,
-      "ttfa": 6.85
+      "speed": 353.24,
+      "ttfa": 6.93
     },
     {
       "slug": "deephermes-3-llama-3-1-8b-preview",
@@ -7375,8 +7375,8 @@
       "intelligenceIndex": 7.8,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 138.55,
-      "ttfa": 15.71
+      "speed": 142.02,
+      "ttfa": 15.36
     },
     {
       "slug": "claude-opus-5",
@@ -7389,8 +7389,8 @@
       "intelligenceIndex": 50.8,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 52.53,
-      "ttfa": 37.52
+      "speed": 52.29,
+      "ttfa": 50.05
     },
     {
       "slug": "qwen3-omni-30b-a3b-reasoning",
@@ -7403,8 +7403,8 @@
       "intelligenceIndex": 7.8,
       "priceInput": 0.25,
       "priceOutput": 0.97,
-      "speed": 102.47,
-      "ttfa": 21.36
+      "speed": 102.62,
+      "ttfa": 21.38
     },
     {
       "slug": "qwen-2-5-max",
@@ -7431,8 +7431,8 @@
       "intelligenceIndex": 31.7,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 67.9,
-      "ttfa": 7.42
+      "speed": 67.81,
+      "ttfa": 7.86
     },
     {
       "slug": "kimi-k2-5-non-reasoning",
@@ -7445,8 +7445,8 @@
       "intelligenceIndex": 19.4,
       "priceInput": 0.6,
       "priceOutput": 3,
-      "speed": 53.49,
-      "ttfa": 2.38
+      "speed": 53.05,
+      "ttfa": 2.16
     },
     {
       "slug": "gpt-5-4-mini",
@@ -7459,8 +7459,8 @@
       "intelligenceIndex": 24.1,
       "priceInput": 0.75,
       "priceOutput": 4.5,
-      "speed": 240.96,
-      "ttfa": 112.92
+      "speed": 215.85,
+      "ttfa": 106.67
     },
     {
       "slug": "k2-horizon-375b-a23b",
@@ -7473,8 +7473,8 @@
       "intelligenceIndex": 30.5,
       "priceInput": 0,
       "priceOutput": 0,
-      "speed": 908.69,
-      "ttfa": 4.28
+      "speed": 507.42,
+      "ttfa": 6.05
     },
     {
       "slug": "claude-sonnet-5-5-low",
@@ -7487,8 +7487,8 @@
       "intelligenceIndex": 35.9,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 103.95,
-      "ttfa": 1.4
+      "speed": 105.19,
+      "ttfa": 0.98
     },
     {
       "slug": "gemini-3-1-pro-preview",
@@ -7501,8 +7501,8 @@
       "intelligenceIndex": 29.7,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 130.19,
-      "ttfa": 21.06
+      "speed": 132.24,
+      "ttfa": 20.54
     },
     {
       "slug": "qwen3-235b-a22b-instruct-reasoning",
@@ -7530,7 +7530,7 @@
       "priceInput": 0.25,
       "priceOutput": 2,
       "speed": 116.18,
-      "ttfa": 0.83
+      "ttfa": 0.84
     },
     {
       "slug": "deepseek-v2-5",
@@ -7571,7 +7571,7 @@
       "intelligenceIndex": 42.1,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 125.63,
+      "speed": 130.18,
       "ttfa": 101
     },
     {
@@ -7599,8 +7599,8 @@
       "intelligenceIndex": 22,
       "priceInput": 0.6,
       "priceOutput": 2.5,
-      "speed": 120.23,
-      "ttfa": 18.51
+      "speed": 121.53,
+      "ttfa": 18.37
     },
     {
       "slug": "mimo-v2-flash-reasoning",
@@ -7627,8 +7627,8 @@
       "intelligenceIndex": 30.4,
       "priceInput": 0.435,
       "priceOutput": 0.87,
-      "speed": 101.8,
-      "ttfa": 44.79
+      "speed": 103.58,
+      "ttfa": 44.07
     },
     {
       "slug": "qwen3-32b-instruct",
@@ -7641,8 +7641,8 @@
       "intelligenceIndex": 7.3,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 58.47,
-      "ttfa": 1.39
+      "speed": 60.01,
+      "ttfa": 1.36
     },
     {
       "slug": "gpt-6-luna-low",
@@ -7655,8 +7655,8 @@
       "intelligenceIndex": 21.5,
       "priceInput": 0.1,
       "priceOutput": 0.5,
-      "speed": 111.28,
-      "ttfa": 2.23
+      "speed": 117.47,
+      "ttfa": 2.31
     },
     {
       "slug": "grok-4-6-low",
@@ -7669,8 +7669,8 @@
       "intelligenceIndex": 35.1,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 78.77,
-      "ttfa": 7
+      "speed": 78.62,
+      "ttfa": 7.28
     },
     {
       "slug": "gpt-4o",
@@ -7683,8 +7683,8 @@
       "intelligenceIndex": 8.4,
       "priceInput": 2.5,
       "priceOutput": 10,
-      "speed": 175.29,
-      "ttfa": 1.04
+      "speed": 182.69,
+      "ttfa": 0.97
     },
     {
       "slug": "g9v3-39a5b",
@@ -7711,8 +7711,8 @@
       "intelligenceIndex": 11.7,
       "priceInput": 0.2,
       "priceOutput": 1.25,
-      "speed": 167.99,
-      "ttfa": 0.63
+      "speed": 163.12,
+      "ttfa": 0.61
     },
     {
       "slug": "claude-4-5-haiku",
@@ -7725,7 +7725,7 @@
       "intelligenceIndex": 15.4,
       "priceInput": 1,
       "priceOutput": 5,
-      "speed": 83.59,
+      "speed": 84.3,
       "ttfa": 0.48
     },
     {
@@ -7740,7 +7740,7 @@
       "priceInput": 0.25,
       "priceOutput": 2,
       "speed": 123.41,
-      "ttfa": 9.48
+      "ttfa": 11.36
     },
     {
       "slug": "gpt-5-minimal",
@@ -7753,8 +7753,8 @@
       "intelligenceIndex": 11.4,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 93.9,
-      "ttfa": 1.04
+      "speed": 88.92,
+      "ttfa": 1.05
     },
     {
       "slug": "diffusiongemma-26b-a4b",
@@ -7781,8 +7781,8 @@
       "intelligenceIndex": 26,
       "priceInput": 5,
       "priceOutput": 30,
-      "speed": 154.74,
-      "ttfa": 13.83
+      "speed": 152.44,
+      "ttfa": 14.02
     },
     {
       "slug": "qwen-chat-14b",
@@ -7823,8 +7823,8 @@
       "intelligenceIndex": 47.6,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 103.47,
-      "ttfa": 81.21
+      "speed": 106.45,
+      "ttfa": 101.02
     },
     {
       "slug": "gemini-2-0-pro-experimental-02-05",
@@ -7851,8 +7851,8 @@
       "intelligenceIndex": 25.7,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 111.69,
-      "ttfa": 17.09
+      "speed": 116.57,
+      "ttfa": 14.6
     },
     {
       "slug": "deepseek-coder-v2-lite",
@@ -7908,7 +7908,7 @@
       "priceInput": 5,
       "priceOutput": 30,
       "speed": 77.65,
-      "ttfa": 1.72
+      "ttfa": 1.69
     },
     {
       "slug": "step-3-5-flash-0202",
@@ -7921,8 +7921,8 @@
       "intelligenceIndex": 16.6,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 144.63,
-      "ttfa": 17.13
+      "speed": 144.25,
+      "ttfa": 17.22
     },
     {
       "slug": "glm-4-7-flash-non-reasoning",
@@ -7935,8 +7935,8 @@
       "intelligenceIndex": 10.6,
       "priceInput": 0.07,
       "priceOutput": 0.4,
-      "speed": 101.27,
-      "ttfa": 1.75
+      "speed": 108.37,
+      "ttfa": 1.86
     },
     {
       "slug": "olmo-3-32b-think",
@@ -7977,8 +7977,8 @@
       "intelligenceIndex": 44.3,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 79.71,
-      "ttfa": 25.25
+      "speed": 73.85,
+      "ttfa": 27.86
     },
     {
       "slug": "gpt-oss-120b-low",
@@ -7991,8 +7991,8 @@
       "intelligenceIndex": 10.2,
       "priceInput": 0.125,
       "priceOutput": 0.595,
-      "speed": 261.36,
-      "ttfa": 8.48
+      "speed": 266.41,
+      "ttfa": 8.27
     },
     {
       "slug": "o3-pro",
@@ -8047,8 +8047,8 @@
       "intelligenceIndex": 34.3,
       "priceInput": 1.4,
       "priceOutput": 4.4,
-      "speed": 90.2,
-      "ttfa": 25.27
+      "speed": 90.21,
+      "ttfa": 25.25
     },
     {
       "slug": "devstral-small-2505",
@@ -8075,8 +8075,8 @@
       "intelligenceIndex": 27.5,
       "priceInput": 2,
       "priceOutput": 12,
-      "speed": 114.44,
-      "ttfa": 1.39
+      "speed": 115.62,
+      "ttfa": 1.35
     },
     {
       "slug": "claude-4-1-opus-thinking",
@@ -8103,8 +8103,8 @@
       "intelligenceIndex": 14.7,
       "priceInput": 0,
       "priceOutput": 0,
-      "speed": 35.84,
-      "ttfa": 49.51
+      "speed": 35.48,
+      "ttfa": 50.01
     },
     {
       "slug": "claude-fable-5",
@@ -8117,8 +8117,8 @@
       "intelligenceIndex": 49.6,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 68.83,
-      "ttfa": 59.81
+      "speed": 65.26,
+      "ttfa": 77.71
     },
     {
       "slug": "glm-5-3",
@@ -8131,8 +8131,8 @@
       "intelligenceIndex": 44.8,
       "priceInput": 1.4,
       "priceOutput": 4.4,
-      "speed": 85.71,
-      "ttfa": 26.07
+      "speed": 94.9,
+      "ttfa": 23.52
     },
     {
       "slug": "qwen3-vl-30b-a3b-reasoning",
@@ -8215,8 +8215,8 @@
       "intelligenceIndex": 13.9,
       "priceInput": 0.165,
       "priceOutput": 0.4,
-      "speed": 50.99,
-      "ttfa": 1.71
+      "speed": 54.49,
+      "ttfa": 1.82
     },
     {
       "slug": "gpt-5-1-non-reasoning",
@@ -8229,8 +8229,8 @@
       "intelligenceIndex": 13.3,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 94.65,
-      "ttfa": 1.03
+      "speed": 122.07,
+      "ttfa": 1.02
     },
     {
       "slug": "gemini-3-pro",
@@ -8285,8 +8285,8 @@
       "intelligenceIndex": 11.2,
       "priceInput": 0.3,
       "priceOutput": 0.9,
-      "speed": 89.33,
-      "ttfa": 26.12
+      "speed": 85.03,
+      "ttfa": 27.5
     },
     {
       "slug": "minicpm5-1b-non-reasoning",
@@ -8313,7 +8313,7 @@
       "intelligenceIndex": 52.6,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 78.13,
+      "speed": 78.84,
       "ttfa": 57.01
     },
     {
@@ -8341,7 +8341,7 @@
       "intelligenceIndex": 7.4,
       "priceInput": 1,
       "priceOutput": 3,
-      "speed": 40.17,
+      "speed": 43.76,
       "ttfa": 2.28
     },
     {
@@ -8355,8 +8355,8 @@
       "intelligenceIndex": 28.5,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 97.42,
-      "ttfa": 0.94
+      "speed": 100.68,
+      "ttfa": 0.86
     },
     {
       "slug": "minimax-m3-1-flash",
@@ -8369,8 +8369,8 @@
       "intelligenceIndex": 42.7,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 95.55,
-      "ttfa": 22.44
+      "speed": 111.71,
+      "ttfa": 19.36
     },
     {
       "slug": "granite-4-1-30b",
@@ -8397,8 +8397,8 @@
       "intelligenceIndex": 20.4,
       "priceInput": 1.32,
       "priceOutput": 3.96,
-      "speed": 100,
-      "ttfa": 1.71
+      "speed": 98.07,
+      "ttfa": 1.75
     },
     {
       "slug": "gpt-5-4-nano",
@@ -8411,8 +8411,8 @@
       "intelligenceIndex": 20.7,
       "priceInput": 0.2,
       "priceOutput": 1.25,
-      "speed": 168.29,
-      "ttfa": 53.28
+      "speed": 166.62,
+      "ttfa": 54.18
     },
     {
       "slug": "muse-spark-1-3-xhigh",
@@ -8425,8 +8425,8 @@
       "intelligenceIndex": 45.1,
       "priceInput": 1.25,
       "priceOutput": 4.25,
-      "speed": 289.51,
-      "ttfa": 29.16
+      "speed": 304.7,
+      "ttfa": 27.41
     },
     {
       "slug": "claude-sonnet-5-non-reasoning",
@@ -8439,8 +8439,8 @@
       "intelligenceIndex": 23.2,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 67.65,
-      "ttfa": 0.8
+      "speed": 66.23,
+      "ttfa": 0.81
     },
     {
       "slug": "qwen3-vl-235b-a22b-instruct",
@@ -8453,8 +8453,8 @@
       "intelligenceIndex": 9.9,
       "priceInput": 0.215,
       "priceOutput": 1.39,
-      "speed": 38.75,
-      "ttfa": 1.24
+      "speed": 41.93,
+      "ttfa": 1.01
     },
     {
       "slug": "muse-spark-1-1",
@@ -8467,8 +8467,8 @@
       "intelligenceIndex": 33.7,
       "priceInput": 1.25,
       "priceOutput": 4.25,
-      "speed": 308.69,
-      "ttfa": 17.41
+      "speed": 294.94,
+      "ttfa": 18.71
     },
     {
       "slug": "deepseek-v3-2-reasoning",
@@ -8495,8 +8495,8 @@
       "intelligenceIndex": 44.2,
       "priceInput": 2,
       "priceOutput": 6,
-      "speed": 81.86,
-      "ttfa": 28.94
+      "speed": 79.73,
+      "ttfa": 30.26
     },
     {
       "slug": "exaone-4-0-1-2b-reasoning",
@@ -8523,8 +8523,8 @@
       "intelligenceIndex": 8.9,
       "priceInput": 0.02,
       "priceOutput": 0.1,
-      "speed": 42.04,
-      "ttfa": 48.52
+      "speed": 45.36,
+      "ttfa": 45
     },
     {
       "slug": "deepseek-v4-flash-0420",
@@ -8537,8 +8537,8 @@
       "intelligenceIndex": 24.2,
       "priceInput": 0.1119,
       "priceOutput": 0.2338,
-      "speed": 47.56,
-      "ttfa": 119.43
+      "speed": 57.82,
+      "ttfa": 98.41
     },
     {
       "slug": "claude-3-7-sonnet",
@@ -8565,8 +8565,8 @@
       "intelligenceIndex": 47,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 89.13,
-      "ttfa": 85.9
+      "speed": 81.71,
+      "ttfa": 86.07
     },
     {
       "slug": "solar-mini",
@@ -8594,7 +8594,7 @@
       "priceInput": 4,
       "priceOutput": 20,
       "speed": 82.48,
-      "ttfa": 19.91
+      "ttfa": 29.29
     },
     {
       "slug": "gpt-6-sol-xhigh",
@@ -8607,8 +8607,8 @@
       "intelligenceIndex": 44.2,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 97.29,
-      "ttfa": 38.14
+      "speed": 104.64,
+      "ttfa": 31.71
     },
     {
       "slug": "qwen3-coder-30b-a3b-instruct",
@@ -8621,8 +8621,8 @@
       "intelligenceIndex": 9.6,
       "priceInput": 0.19,
       "priceOutput": 0.765,
-      "speed": 243.69,
-      "ttfa": 1.07
+      "speed": 265.99,
+      "ttfa": 1.01
     },
     {
       "slug": "k2-v2-low",
@@ -8663,8 +8663,8 @@
       "intelligenceIndex": 5.6,
       "priceInput": 0.2,
       "priceOutput": 0.8,
-      "speed": 88.02,
-      "ttfa": 24.16
+      "speed": 88.07,
+      "ttfa": 24.1
     },
     {
       "slug": "deepseek-v4-1-flash",
@@ -8677,8 +8677,8 @@
       "intelligenceIndex": 39.5,
       "priceInput": 0.295,
       "priceOutput": 1.2,
-      "speed": 181.02,
-      "ttfa": 12.01
+      "speed": 177.97,
+      "ttfa": 12.2
     },
     {
       "slug": "gpt-5-6-luna-non-reasoning",
@@ -8691,8 +8691,8 @@
       "intelligenceIndex": 15.5,
       "priceInput": 0.2,
       "priceOutput": 1.2,
-      "speed": 128.71,
-      "ttfa": 0.74
+      "speed": 120.42,
+      "ttfa": 0.73
     },
     {
       "slug": "mistral-medium-3-5",
@@ -8705,8 +8705,8 @@
       "intelligenceIndex": 14.2,
       "priceInput": 1.5,
       "priceOutput": 7.5,
-      "speed": 159.31,
-      "ttfa": 14.8
+      "speed": 162.46,
+      "ttfa": 14.69
     },
     {
       "slug": "k2-v2-medium",
@@ -8817,8 +8817,8 @@
       "intelligenceIndex": 56,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 84.92,
-      "ttfa": 114.77
+      "speed": 82.04,
+      "ttfa": 109.13
     },
     {
       "slug": "claude-sonnet-4-6-adaptive",
@@ -8832,7 +8832,7 @@
       "priceInput": 3,
       "priceOutput": 15,
       "speed": 55.81,
-      "ttfa": 64
+      "ttfa": 70.02
     },
     {
       "slug": "deepseek-r1-distill-qwen-32b",
@@ -8859,7 +8859,7 @@
       "intelligenceIndex": 13.9,
       "priceInput": 0.27,
       "priceOutput": 1,
-      "speed": 60.91,
+      "speed": 66.89,
       "ttfa": 0.74
     },
     {
@@ -8902,7 +8902,7 @@
       "priceInput": 10,
       "priceOutput": 50,
       "speed": 56.61,
-      "ttfa": 35.27
+      "ttfa": 36.61
     },
     {
       "slug": "gpt-5-nano",
@@ -8915,8 +8915,8 @@
       "intelligenceIndex": 13,
       "priceInput": 0.05,
       "priceOutput": 0.4,
-      "speed": 116.75,
-      "ttfa": 86.48
+      "speed": 135.71,
+      "ttfa": 78.24
     },
     {
       "slug": "lfm2-5-2-6b",
@@ -8971,8 +8971,8 @@
       "intelligenceIndex": 26.5,
       "priceInput": 0.225,
       "priceOutput": 0.575,
-      "speed": 443.77,
-      "ttfa": 5.22
+      "speed": 446.22,
+      "ttfa": 5.25
     },
     {
       "slug": "gpt-4o-realtime-dec-2024",
@@ -9013,8 +9013,8 @@
       "intelligenceIndex": 20.1,
       "priceInput": 0.075,
       "priceOutput": 0.22,
-      "speed": 314.13,
-      "ttfa": 9.19
+      "speed": 324.59,
+      "ttfa": 8.99
     },
     {
       "slug": "gpt-5-5-instant-05-26",
@@ -9083,8 +9083,8 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.05,
       "priceOutput": 0.08,
-      "speed": 39.41,
-      "ttfa": 1.09
+      "speed": 45.81,
+      "ttfa": 1.07
     },
     {
       "slug": "gpt-6-1-sol-low",
@@ -9097,8 +9097,8 @@
       "intelligenceIndex": 42.1,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 47.78,
-      "ttfa": 2.16
+      "speed": 50.79,
+      "ttfa": 1.87
     },
     {
       "slug": "glm-5-2-non-reasoning",
@@ -9111,8 +9111,8 @@
       "intelligenceIndex": 22.4,
       "priceInput": 1.4,
       "priceOutput": 4.4,
-      "speed": 177.84,
-      "ttfa": 1.11
+      "speed": 181.94,
+      "ttfa": 1.15
     },
     {
       "slug": "o1-pro",
@@ -9153,8 +9153,8 @@
       "intelligenceIndex": 49.6,
       "priceInput": 10,
       "priceOutput": 50,
-      "speed": 51.79,
-      "ttfa": 4.83
+      "speed": 52.47,
+      "ttfa": 4.31
     },
     {
       "slug": "gpt-4o-2024-05-13",
@@ -9167,8 +9167,8 @@
       "intelligenceIndex": 7.3,
       "priceInput": 5,
       "priceOutput": 15,
-      "speed": 135.51,
-      "ttfa": 1.03
+      "speed": 123.77,
+      "ttfa": 1.08
     },
     {
       "slug": "muse-wonder-full",
@@ -9195,8 +9195,8 @@
       "intelligenceIndex": 40.7,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 53.71,
-      "ttfa": 21.74
+      "speed": 52.84,
+      "ttfa": 24.13
     },
     {
       "slug": "cogito-v2-1-reasoning",
@@ -9223,8 +9223,8 @@
       "intelligenceIndex": 51.2,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 82.25,
-      "ttfa": 11.63
+      "speed": 83,
+      "ttfa": 14.66
     },
     {
       "slug": "gpt-5-chatgpt",
@@ -9265,8 +9265,8 @@
       "intelligenceIndex": 16.6,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 120.69,
-      "ttfa": 20.39
+      "speed": 122.91,
+      "ttfa": 19.97
     },
     {
       "slug": "solar-pro-2-reasoning",
@@ -9335,8 +9335,8 @@
       "intelligenceIndex": 6.7,
       "priceInput": 0.12,
       "priceOutput": 0.24,
-      "speed": 75.54,
-      "ttfa": 0.91
+      "speed": 82.94,
+      "ttfa": 0.86
     },
     {
       "slug": "phi-4",
@@ -9349,8 +9349,8 @@
       "intelligenceIndex": 5.9,
       "priceInput": 0.125,
       "priceOutput": 0.5,
-      "speed": 37.43,
-      "ttfa": 2.67
+      "speed": 38.97,
+      "ttfa": 2.55
     },
     {
       "slug": "qwen3-5-35b-a3b-non-reasoning",
@@ -9363,8 +9363,8 @@
       "intelligenceIndex": 15.1,
       "priceInput": 0.25,
       "priceOutput": 2,
-      "speed": 166.65,
-      "ttfa": 1.99
+      "speed": 163.42,
+      "ttfa": 2.04
     },
     {
       "slug": "claude-sonnet-5-medium",
@@ -9377,8 +9377,8 @@
       "intelligenceIndex": 28.1,
       "priceInput": 2,
       "priceOutput": 10,
-      "speed": 68.88,
-      "ttfa": 1.71
+      "speed": 68.14,
+      "ttfa": 1.67
     },
     {
       "slug": "gpt-oss-120b",
@@ -9391,8 +9391,8 @@
       "intelligenceIndex": 11.6,
       "priceInput": 0.15,
       "priceOutput": 0.6,
-      "speed": 208.69,
-      "ttfa": 10.41
+      "speed": 232.04,
+      "ttfa": 9.4
     },
     {
       "slug": "deepseek-v4-1-flash-1017",
@@ -9405,8 +9405,8 @@
       "intelligenceIndex": 45.1,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 192.42,
-      "ttfa": 11.54
+      "speed": 169.08,
+      "ttfa": 13.01
     },
     {
       "slug": "glm-5-non-reasoning",
@@ -9419,7 +9419,7 @@
       "intelligenceIndex": 21.8,
       "priceInput": 1,
       "priceOutput": 3.2,
-      "speed": 67.83,
+      "speed": 69.08,
       "ttfa": 1.84
     },
     {
@@ -9433,8 +9433,8 @@
       "intelligenceIndex": 7.4,
       "priceInput": 0.04,
       "priceOutput": 0.16,
-      "speed": 97.51,
-      "ttfa": 21.28
+      "speed": 122.32,
+      "ttfa": 16.98
     },
     {
       "slug": "claude-sonnet-4-6-non-reasoning-low-effort",
@@ -9447,8 +9447,8 @@
       "intelligenceIndex": 23.3,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 45.92,
-      "ttfa": 1.07
+      "speed": 46.72,
+      "ttfa": 0.98
     },
     {
       "slug": "claude-4-1-opus",
@@ -9475,8 +9475,8 @@
       "intelligenceIndex": 53.6,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 80.65,
-      "ttfa": 24.3
+      "speed": 80.34,
+      "ttfa": 27.36
     },
     {
       "slug": "qwen3-30b-a3b-instruct",
@@ -9489,8 +9489,8 @@
       "intelligenceIndex": 6.6,
       "priceInput": 0.12,
       "priceOutput": 0.5,
-      "speed": 144.6,
-      "ttfa": 0.55
+      "speed": 157.05,
+      "ttfa": 0.59
     },
     {
       "slug": "qwen3-6-plus",
@@ -9503,8 +9503,8 @@
       "intelligenceIndex": 27,
       "priceInput": 0.5,
       "priceOutput": 3,
-      "speed": 55.75,
-      "ttfa": 101.72
+      "speed": 55.65,
+      "ttfa": 101.9
     },
     {
       "slug": "agnes-2-5-pro-beta",
@@ -9517,8 +9517,8 @@
       "intelligenceIndex": 35.2,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 108.03,
-      "ttfa": 19.92
+      "speed": 115.94,
+      "ttfa": 18.64
     },
     {
       "slug": "nova-2-0-pro-reasoning-low",
@@ -9531,8 +9531,8 @@
       "intelligenceIndex": 12.8,
       "priceInput": 1.25,
       "priceOutput": 10,
-      "speed": 119.29,
-      "ttfa": 27.63
+      "speed": 118.05,
+      "ttfa": 27.54
     },
     {
       "slug": "gemini-2-5-flash-lite-reasoning",
@@ -9546,7 +9546,7 @@
       "priceInput": 0.1,
       "priceOutput": 0.4,
       "speed": 372.55,
-      "ttfa": 14.15
+      "ttfa": 15.08
     },
     {
       "slug": "qwen3-vl-4b-instruct",
@@ -9573,8 +9573,8 @@
       "intelligenceIndex": 12.7,
       "priceInput": 0.23,
       "priceOutput": 2.3,
-      "speed": 69.77,
-      "ttfa": 29.48
+      "speed": 83.8,
+      "ttfa": 24.6
     },
     {
       "slug": "gemini-3-8-flash-low",
@@ -9615,8 +9615,8 @@
       "intelligenceIndex": 18.6,
       "priceInput": 0.3,
       "priceOutput": 1.2,
-      "speed": 103.87,
-      "ttfa": 20.66
+      "speed": 100.28,
+      "ttfa": 21.31
     },
     {
       "slug": "jamba-reasoning-3b",
@@ -9643,8 +9643,8 @@
       "intelligenceIndex": 33.7,
       "priceInput": 1.4,
       "priceOutput": 4.4,
-      "speed": 92.53,
-      "ttfa": 24.78
+      "speed": 94.08,
+      "ttfa": 24.47
     },
     {
       "slug": "kimi-k3",
@@ -9657,8 +9657,8 @@
       "intelligenceIndex": 43.6,
       "priceInput": 3,
       "priceOutput": 15,
-      "speed": 39.56,
-      "ttfa": 53.94
+      "speed": 46.53,
+      "ttfa": 46.19
     },
     {
       "slug": "olmo-2-7b",
@@ -9699,8 +9699,8 @@
       "intelligenceIndex": 26.7,
       "priceInput": 0.11,
       "priceOutput": 0.33,
-      "speed": 178.36,
-      "ttfa": 12.46
+      "speed": 159.27,
+      "ttfa": 13.73
     },
     {
       "slug": "kat-coder-pro-v1",
@@ -9727,8 +9727,8 @@
       "intelligenceIndex": 13.7,
       "priceInput": 0.56,
       "priceOutput": 1.68,
-      "speed": 96.34,
-      "ttfa": 1.42
+      "speed": 98.14,
+      "ttfa": 1.38
     },
     {
       "slug": "lfm2-24b-a2b",
@@ -9755,8 +9755,8 @@
       "intelligenceIndex": 12.5,
       "priceInput": 0.3,
       "priceOutput": 2.5,
-      "speed": 176.69,
-      "ttfa": 24.06
+      "speed": 179.72,
+      "ttfa": 23.87
     },
     {
       "slug": "kat-coder-pro-v2",
@@ -9783,8 +9783,8 @@
       "intelligenceIndex": 9.2,
       "priceInput": 0.31,
       "priceOutput": 1,
-      "speed": 87.89,
-      "ttfa": 1.05
+      "speed": 94.74,
+      "ttfa": 0.92
     },
     {
       "slug": "gpt-5-1-codex-mini",
@@ -9797,8 +9797,8 @@
       "intelligenceIndex": 20.4,
       "priceInput": 0.25,
       "priceOutput": 2,
-      "speed": 170.66,
-      "ttfa": 7.65
+      "speed": 171.34,
+      "ttfa": 10.17
     },
     {
       "slug": "gemini-2-0-flash-experimental",
@@ -9839,8 +9839,8 @@
       "intelligenceIndex": 24.3,
       "priceInput": 1.25,
       "priceOutput": 2.5,
-      "speed": 86.99,
-      "ttfa": 6.25
+      "speed": 87.76,
+      "ttfa": 7.2
     },
     {
       "slug": "deepseek-v4-flash",
@@ -9853,7 +9853,7 @@
       "intelligenceIndex": 34.3,
       "priceInput": 0.14,
       "priceOutput": 0.28,
-      "speed": 150.23,
+      "speed": 150.15,
       "ttfa": 14.61
     },
     {
@@ -9867,8 +9867,8 @@
       "intelligenceIndex": 14.2,
       "priceInput": 0.1,
       "priceOutput": 0.3,
-      "speed": 117.68,
-      "ttfa": 19.25
+      "speed": 114.21,
+      "ttfa": 19.77
     },
     {
       "slug": "muse-wonder",
@@ -9881,8 +9881,8 @@
       "intelligenceIndex": 52.4,
       "priceInput": 4,
       "priceOutput": 20,
-      "speed": 145.17,
-      "ttfa": 40.3
+      "speed": 161.64,
+      "ttfa": 37.61
     },
     {
       "slug": "claude-opus-5-medium",
@@ -9895,8 +9895,8 @@
       "intelligenceIndex": 44.8,
       "priceInput": 5,
       "priceOutput": 25,
-      "speed": 50.92,
-      "ttfa": 3.4
+      "speed": 51.51,
+      "ttfa": 3.03
     },
     {
       "slug": "grok-3-mini-reasoning",
@@ -9909,8 +9909,8 @@
       "intelligenceIndex": 14.6,
       "priceInput": 0.3,
       "priceOutput": 0.5,
-      "speed": 65.79,
-      "ttfa": 31.95
+      "speed": 59.44,
+      "ttfa": 35.2
     },
     {
       "slug": "llama-2-chat-7b",
@@ -9927,7 +9927,7 @@
       "ttfa": null
     }
   ],
-  "via": "Artificial Analysis API v2 (free) via daily mirror 2026-10-24",
-  "fetchedAt": "2026-10-25T04:50:04.396Z",
+  "via": "Artificial Analysis API v2 (free) via daily mirror 2026-10-25",
+  "fetchedAt": "2026-10-25T11:39:41.269Z",
   "upstreamUpdatedAt": null
 }
